@@ -36,6 +36,7 @@ Este repositorio es la **fuente de verdad documental** de SistemaMaestro. El có
 ## Reglas de trabajo
 
 - Carga `protocolo-de-cambio` antes de tocar código.
+- Toda prueba manual se pide con la skill `credenciales-de-prueba`: URL, usuario, contraseña, MFA, vigencia y limpieza en el mismo mensaje.
 - Rama dedicada, línea base de pruebas y evidencia al final.
 - No trabajar directamente en `main` de `tienda` sin rama.
 - Una decisión por ADR; documenta antes de implementar.

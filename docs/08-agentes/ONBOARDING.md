@@ -29,7 +29,7 @@ Desde `SistemaMaestro`:
 powershell -ExecutionPolicy Bypass -File scripts\preparar-entorno.ps1
 ```
 
-El script copia las 6 skills P0 a:
+El script copia todas las skills del catálogo a:
 
 - `%USERPROFILE%\.config\opencode\skills\`
 - `%USERPROFILE%\.agents\skills\`
@@ -42,6 +42,8 @@ Skills que deben aparecer:
 4. `testing-dotnet`
 5. `seguridad-permisos`
 6. `backup-recovery`
+7. `preguntar-a-las-ias`
+8. `credenciales-de-prueba`
 
 Instalación manual, si el script falla:
 
@@ -239,7 +241,7 @@ La rama `fix/android-soporte-cache` corrige el paquete de soporte que se copiaba
 
 - [ ] Repos clonados y `main` actualizado.
 - [ ] `scripts\preparar-entorno.ps1` ejecutado.
-- [ ] 6 skills P0 + graphify visibles en OpenCode.
+- [ ] 6 skills P0 + `preguntar-a-las-ias` + `credenciales-de-prueba` + graphify visibles en OpenCode.
 - [ ] `dotnet test` en 378/378.
 - [ ] `adb devices -l` muestra el teléfono como `device`.
 - [ ] `AGENTS.md` leído.

@@ -1,5 +1,10 @@
 # Changelog de agentes y skills
 
+## 2026-11-28 — `credenciales-de-prueba`
+
+- Nueva skill P1: toda petición de prueba manual entrega URL, usuario, contraseña, rol, MFA, vigencia, datos, pasos, resultado esperado y limpieza en el mismo mensaje.
+- Se instala en `~/.config/opencode/skills` y `~/.agents/skills`; se agrega al catálogo y al checklist de onboarding.
+
 ## 2026-11-23 — v1.2 `backup-recovery`
 
 - H1 mergeado a `main` (PR #40, `41c5983`).

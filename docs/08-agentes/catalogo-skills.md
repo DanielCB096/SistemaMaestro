@@ -23,6 +23,7 @@
 | 12 | `adr-decisiones` | contexto | P1 | Contexto, decisión, consecuencias y evidencia | Decisión estructural o cierre de hito | Claude/DeepSeek | definida |
 | 13 | `graphify` | herramienta | P2 | Grafo consultable de código y documentos | Exploración, impacto y desmontaje | DeepSeek | instalada |
 | 14 | [`preguntar-a-las-ias`](skills/preguntar-a-las-ias/SKILL.md) | herramienta | P2 | Debate multi-modelo en el navegador: roles, dos rondas y síntesis | Decisiones de producto, arquitectura, precios o UX | DeepSeek/Claude | instalada |
+| 15 | [`credenciales-de-prueba`](skills/credenciales-de-prueba/SKILL.md) | ejecución | P1 | Entregar URL, usuario, contraseña, MFA, vigencia y limpieza en cada prueba manual | Cuando el agente pide probar, confirmar o iniciar sesión | DeepSeek | instalada |
 
 ## Criterios de prioridad
 
@@ -95,6 +96,12 @@ Documento de contexto, no skill de ejecución. Mantiene el alcance: cliente idea
 #### `adr-decisiones`
 
 Plantilla ligera de contexto, decisión, consecuencias y evidencia. Se activa al cerrar un hito o cambiar arquitectura. Claude lo usa como autor; DeepSeek lo verifica contra el código.
+
+#### `credenciales-de-prueba`
+
+- **Problema:** el agente pide «inicia sesión y prueba» sin dar usuario, contraseña ni URL, y la persona pierde tiempo o prueba en el entorno equivocado.
+- **Regla central:** si se pide una prueba manual, el mismo mensaje entrega entorno, URL, usuario, contraseña, rol, MFA, vigencia, datos, pasos, resultado esperado y limpieza.
+- **Criterio:** cualquier petición de prueba permite entrar a la primera, sin pedir datos adicionales; las credenciales temporales se eliminan al terminar.
 
 ### P2
 
