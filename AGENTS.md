@@ -79,12 +79,11 @@ Este repositorio es la **fuente de verdad documental** de SistemaMaestro. El có
 
 ## Siguiente paso
 
-**Trabajo activo: gym-dotnet.** Producción en 1.7.9; 1.7.13 validado en staging; historial de membresía reaplicado y pendiente de prueba viva. El piloto de POSale queda preparado y esperando tienda; Taller & Servicio Express queda en pausa. Ver [`docs/06-referencias/gym-dotnet.md`](docs/06-referencias/gym-dotnet.md).
+**Trabajo activo: gym-dotnet.** Producción en 1.7.9; 1.7.13 validado en staging; historial de membresía (D) probado en vivo y fusionado a `main` (`013f717`); pendiente desplegar 1.7.13 y el backfill. El piloto de POSale queda preparado y esperando tienda; Taller & Servicio Express queda en pausa. Ver [`docs/06-referencias/gym-dotnet.md`](docs/06-referencias/gym-dotnet.md).
 
 1. Desplegar **1.7.13** en producción en una ventana con UAC, siguiendo `docs/release-1.7.13.md` del repo `gym-dotnet`.
-2. Probar **D (historial de membresía)** en vivo con credenciales: alta, dos renovaciones, congelar, reanudar, cancelar y pago; revisar la línea de tiempo y el rollback de transacción.
-3. Si D pasa, mergear `feat/membership-history-reapply` y hacer el backfill marcado.
-4. Evaluar **C1 (cobranza)** en modo sombra con `feat/collections-shadow`.
-5. POSale: el [kit de piloto](docs/09-pendientes/piloto-posale/README.md) está listo; se ejecuta cuando exista tienda.
-6. Taller: [plan de validación](docs/01-plan/taller-plan-validacion.md) documentado y en pausa.
+2. Preparar el **backfill marcado** de D (`source=backfill`) y decidir si el congelamiento debe recorrer el vencimiento.
+3. Evaluar **C1 (cobranza)** en modo sombra con `feat/collections-shadow`.
+4. POSale: el [kit de piloto](docs/09-pendientes/piloto-posale/README.md) está listo; se ejecuta cuando exista tienda.
+5. Taller: [plan de validación](docs/01-plan/taller-plan-validacion.md) documentado y en pausa.
 
