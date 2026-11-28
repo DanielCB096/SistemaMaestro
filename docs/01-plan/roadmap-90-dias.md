@@ -27,3 +27,7 @@
 | Piloto | Kit y documentación listos; **no iniciado** en tienda real | `tienda/SistemaTienda/docs/08-piloto` |
 
 **Puertas pendientes antes de vender fuera del piloto:** otro equipo/tablet, corte de energía real, restauración con tarjeta en otro equipo, bloqueo/inactividad en Android, instalación limpia y escáner físico. Ver [`docs/09-pendientes`](../09-pendientes).
+
+## Decisión vigente (2026-11-28)
+
+Ejecutar primero la **validación de campo y el piloto de POSale**. La validación comercial va en paralelo, en versión mínima. Clara, Taller & Servicio Express y gimnasio quedan congelados 30 días. Detalle en [`decision-30-dias-2026-11-28.md`](decision-30-dias-2026-11-28.md).

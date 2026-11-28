@@ -79,7 +79,11 @@ Este repositorio es la **fuente de verdad documental** de SistemaMaestro. El có
 
 ## Siguiente paso
 
-1. Ejecutar el piloto con una tienda real: kit, instalación, capacitación y revisiones semanales.
-2. Cerrar los pendientes de campo de H2/H5: restaurar en otro equipo con la tarjeta, restauración guiada, bloqueo en Android, instalación limpia y corte de energía real. Ver [`docs/09-pendientes`](docs/09-pendientes).
-3. Medir la búsqueda con instrumentación en el Android del piloto y probar un escáner físico de 13 dígitos.
+**Decisión 2026-11-28 (ChatGPT, Claude y Gemini):** ejecutar primero la validación de campo y el piloto de POSale; validación comercial en paralelo y mínima. Clara, Taller & Servicio Express y gimnasio quedan congelados 30 días. Ver [`docs/01-plan/decision-30-dias-2026-11-28.md`](docs/01-plan/decision-30-dias-2026-11-28.md).
+
+1. Cerrar las 5 verificaciones de campo: instalación limpia, segundo equipo, corte de energía real, escáner físico y operación autónoma.
+2. Instalar POSale en 2 negocios del mismo segmento; tercero solo como reserva.
+3. Acuerdo de piloto de 1 hoja y one-pager en la semana 1; precio y contrato al día 30.
+4. Métrica: 2 negocios autónomos 10 de 14 días, ≥75% de ventas en POSale, cero pérdida de datos y al menos 1 dispuesto a pagar.
+5. Medir la búsqueda con instrumentación en el Android del piloto y probar un escáner físico de 13 dígitos.
 

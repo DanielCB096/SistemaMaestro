@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-28 — Decisión de continuidad: piloto POSale primero
+
+- Ronda de dos pasos con ChatGPT, Claude y Gemini vía Chrome y la extensión `browse`.
+- Los tres coinciden en **A: validación de campo + piloto POSale**; validación comercial en paralelo y mínima.
+- 2 negocios piloto del mismo segmento; Android con tope de 2 días y congelado si bloquea; Clara, Taller y gimnasio congelados 30 días.
+- Métrica: 2 negocios autónomos 10 de 14 días, ≥75% de ventas en POSale, cero pérdida de datos y al menos 1 dispuesto a pagar.
+- Síntesis en [`docs/01-plan/decision-30-dias-2026-11-28.md`](docs/01-plan/decision-30-dias-2026-11-28.md).
+
 ## 2026-11-28 — Revisión de estado
 
 - `tienda/main` en `35b2e55`, CI en verde (run `46085358495`).

@@ -11,6 +11,7 @@ Repositorio de diseño, decisiones y evolución de la plataforma modular para pe
 ## Estado actual
 
 - **POSale:** H1–H6 implementados y verificados en Windows/Android; funcionalmente completo en Windows.
+- **Decisión 2026-11-28:** ejecutar primero la validación de campo y el piloto de POSale; Clara, Taller y gimnasio quedan congelados 30 días. Ver [`decision-30-dias-2026-11-28.md`](docs/01-plan/decision-30-dias-2026-11-28.md).
 - **Operación:** ventas por rango y por día, reportes por producto/categoría, descuentos, costo en entradas, reembolsos y edición de gastos.
 - **Licencia:** offline perpetua, RSA-PSS, prueba de 30 días y avisos sin bloqueo; 545 pruebas. Falta respaldar la llave privada.
 - **Marca:** POSale; identificadores internos siguen como `SistemaTienda`.
@@ -26,6 +27,7 @@ Repositorio de diseño, decisiones y evolución de la plataforma modular para pe
 |---|---|
 | [Informe de auditoría](docs/00-auditoria/informe-tienda-gym-dotnet.md) | Análisis técnico comparativo de `tienda` y `gym-dotnet`: arquitectura, modelos, funcionalidades, deuda y migración |
 | [Plan maestro v2](docs/01-plan/plan-maestro-v2.md) | Decisiones, producto v2, roadmap de 90 días, riesgos y modelo de colaboración con IA |
+| [Decisión de continuidad 2026-11-28](docs/01-plan/decision-30-dias-2026-11-28.md) | Piloto POSale primero; Clara, Taller y gimnasio congelados 30 días |
 | [Decision Brief v1](docs/01-plan/decision-brief-v1.md) | Primera decisión formal: tienda v2 incremental vs. núcleo nuevo |
 | [Modelo de documentos, pagos y caja](docs/02-arquitectura/modelo-documentos-pagos-caja.md) | Diseño conceptual del núcleo financiero y correcciones al modelo propuesto |
 | [Protocolo de colaboración con IA](docs/05-colaboracion-ia/protocolo.md) | Roles de ChatGPT, Claude, Gemini y DeepSeek; rondas, reglas y ADRs |
