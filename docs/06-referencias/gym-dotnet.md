@@ -35,15 +35,16 @@ Fuente de reglas y patrones (identidad, MFA, backups, operación, componentes UI
 
 ## Estado 2026-11-28
 
-- **Producción:** servicio `centrofitgymservice` en **1.7.9**, healthy.
-- **1.7.13:** MSI y ZIP generados. Validado en staging sobre una copia de producción: `/health` 200, versión 1.7.13, 42 tablas y permiso `audit.view`. **Pendiente la ventana de despliegue con UAC.**
-- **Historial de membresía (D):** **fusionado a `main`** (`013f717`). Build 0 errores, **138/138** pruebas; staging con 43 tablas y `GYM_MEMBERSHIP_EVENTS`. **Prueba viva en staging OK (2026-11-28):** alta, dos renovaciones encadenadas, congelar/reanudar, cancelar con motivo, pago y reasignación con crédito; la línea de tiempo del modal mostró fecha, plan, importe, motivo y usuario. El alta con plan ahora registra `created`. Pendientes: backfill marcado y decidir si el congelamiento recorre el vencimiento.
+- **Producción:** servicio `centrofitgymservice` en **1.7.13**, healthy desde el 2026-11-28 09:09.
+- **1.7.13:** desplegado con MSI, respaldo verificado y rollback en `D:\GymRollback\20261128_pre_1.7.13`. `/health` 200, 41 tablas, `audit.view`, endpoints sin token en 401. Pendiente el humo con credenciales reales (login owner/MFA, acceso y pago).
+- **Historial de membresía (D):** **fusionado a `main`** (`013f717`). Build 0 errores, **138/138** pruebas; **prueba viva en staging OK**: alta, dos renovaciones encadenadas, congelar/reanudar, cancelar con motivo, pago y reasignación con crédito; la línea de tiempo del modal mostró fecha, plan, importe, motivo y usuario. **No va en el MSI 1.7.13**; se entrega en 1.7.14 con el backfill marcado. El alta con plan ya registra `created`.
 - **Cobranza (C1):** rama `feat/collections-shadow` con cobranza en modo aviso y exportación; **no fusionada**.
-- **Siguiente:** desplegar 1.7.13 en ventana con UAC; después evaluar C1 en sombra y preparar el backfill de D.
+- **Siguiente:** humo con credenciales, preparar 1.7.14 con D + backfill y evaluar C1 en sombra.
 
 Documentos de trabajo en el repo `gym-dotnet`:
 
 - [`docs/pruebas-staging-2026-11-28.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-staging-2026-11-28.md)
+- [`docs/despliegue-1.7.13-2026-11-28.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.13-2026-11-28.md)
 - [`docs/release-1.7.13.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/release-1.7.13.md)
 - [`docs/handoff-casa.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/handoff-casa.md)
 - [`docs/pendientes.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pendientes.md)
