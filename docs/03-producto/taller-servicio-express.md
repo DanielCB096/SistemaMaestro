@@ -1,7 +1,8 @@
 # Taller & Servicio Express — producto propuesto
 
-**Estado:** propuesto por tres IAs; pendiente validación con talleres reales.
-**Decisión:** [ADR-018](../07-decisiones/ADR-018-taller-servicio-express.md).
+**Estado:** aprobado para validación; **pausado** el 2026-11-28; se retoma después de gym-dotnet. MVP completo pendiente de 3 pilotos con pago parcial.  
+**Decisión:** [ADR-018](../07-decisiones/ADR-018-taller-servicio-express.md).  
+**Plan de validación:** [taller-plan-validacion.md](../01-plan/taller-plan-validacion.md).  
 **Base:** POSale (SQLite, caja, tickets, roles, MSI, respaldos).
 
 ## Cliente inicial

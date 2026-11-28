@@ -30,4 +30,4 @@
 
 ## Decisión vigente (2026-11-28)
 
-Ejecutar primero la **validación de campo y el piloto de POSale**. La validación comercial va en paralelo, en versión mínima. Clara, Taller & Servicio Express y gimnasio quedan congelados 30 días. Detalle en [`decision-30-dias-2026-11-28.md`](decision-30-dias-2026-11-28.md).
+El trabajo activo es **gym-dotnet**: desplegar 1.7.13 y probar el historial de membresía en vivo. El **piloto de POSale** queda preparado y esperando tienda. **Taller & Servicio Express** queda en pausa; Clara y gimnasio nuevo siguen congelados. Detalle en [`decision-30-dias-2026-11-28.md`](decision-30-dias-2026-11-28.md).

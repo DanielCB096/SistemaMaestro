@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-28 — Trabajo activo: gym-dotnet
+
+- Se prepara el kit completo del piloto POSale (checklist de campo, prospectos, acuerdo, one-pager, tracker y guion de arranque) para ejecutarlo cuando exista tienda.
+- Taller & Servicio Express queda aprobado para validación pero **en pausa**; se retoma después de gym-dotnet.
+- **gym-dotnet pasa a ser el trabajo activo:** 1.7.13 validado en staging (healthy, `audit.view`), producción sigue en 1.7.9.
+- Historial de membresía reaplicado en `feat/membership-history-reapply` (`c862a5c`, grafo `c11739f`): build 0 errores, 138/138 pruebas, 43 tablas y `GYM_MEMBERSHIP_EVENTS` en staging. Falta prueba viva con credenciales, backfill y merge.
+- Próximo: desplegar 1.7.13 en ventana, probar D en vivo y después evaluar C1 en sombra.
+
 ## 2026-11-28 — Decisión de continuidad: piloto POSale primero
 
 - Ronda de dos pasos con ChatGPT, Claude y Gemini vía Chrome y la extensión `browse`.

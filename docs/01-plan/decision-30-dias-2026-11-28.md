@@ -5,6 +5,12 @@
 **Contexto verificado:** POSale funcionalmente completo en Windows (545 pruebas, H1–H6, licencia offline y kit de piloto), Clara 1.5.1 independiente y Taller & Servicio Express solo propuesto (ADR-018).  
 **Decisión:** **A — cerrar la validación de campo y ejecutar el piloto de POSale**. La validación comercial (E) va en paralelo, en versión mínima. Clara, Taller y gimnasio quedan congelados 30 días.
 
+## Ajuste del dueño (2026-11-28)
+
+No hay una tienda piloto disponible todavía. Se prepara el [kit de piloto POSale](../09-pendientes/piloto-posale/README.md) para ejecutarlo cuando exista una tienda y se inicia la **validación de Taller & Servicio Express** mientras tanto. El piloto de POSale no se abandona: queda listo y esperando tienda. Taller solo avanza a validación; su MVP completo sigue condicionado a 3 pilotos con pago parcial ([plan](../01-plan/taller-plan-validacion.md)).
+
+**Segundo ajuste (2026-11-28):** Taller & Servicio Express queda **en pausa** y gym-dotnet pasa a ser el trabajo activo. El sistema ya está en producción (1.7.9), 1.7.13 está validado en staging y el historial de membresía está reaplicado y listo para prueba viva. El piloto de POSale sigue esperando tienda. Taller conserva su plan y se retoma después de cerrar gym-dotnet.
+
 ## Veredicto
 
 Los tres modelos coincidieron: el mayor riesgo ya no es técnico, es de mercado. POSale tiene 545 pruebas, pero todavía no ha demostrado que un negocio real lo instala, lo usa a diario y paga por él.
