@@ -12,6 +12,14 @@
 | [ADR-008](ADR-008-instalacion-actualizacion.md) | Instalación, actualización y reversión | aceptado; verificación en campo pendiente | 2026-11-25 |
 | [ADR-009](ADR-009-onboarding-tickets-busqueda.md) | Onboarding, tickets en espera y búsqueda | aceptado; H6.1–H6.3 implementados | 2026-11-25 |
 | [ADR-010](ADR-010-marca-posale.md) | Marca POSale e icono de la aplicación | aceptado | 2026-11-25 |
+| [ADR-011](ADR-011-restauracion-sin-sesion.md) | Restauración guiada sin sesión | aceptado; prueba manual pendiente | 2026-11-26 |
+| [ADR-012](ADR-012-edicion-gastos.md) | Edición de gastos | aceptado; verificado en Windows | 2026-11-26 |
+| [ADR-013](ADR-013-descuento-por-producto.md) | Descuento por producto | aceptado; verificado en Windows | 2026-11-26 |
+| [ADR-014](ADR-014-costo-entrada.md) | Costo del catálogo al registrar entradas | aceptado; verificado en Windows | 2026-11-27 |
+| [ADR-015](ADR-015-reembolso-anulacion.md) | Reembolso de ventas anuladas | aceptado; verificado en Windows | 2026-11-27 |
+| [ADR-016](ADR-016-licencia-offline.md) | Licencia offline sin bloqueo | aceptado; verificado en Windows | 2026-11-27 |
+| [ADR-017](ADR-017-clara-independiente.md) | Clara como producto independiente de finanzas personales | aceptado | 2026-11-27 |
+| [ADR-018](ADR-018-taller-servicio-express.md) | Siguiente producto: Taller & Servicio Express | propuesto; requiere aprobación | 2026-11-27 |
 | [ADR-000](ADR-000-plantilla.md) | Plantilla | plantilla | — |
 
 ## Reglas

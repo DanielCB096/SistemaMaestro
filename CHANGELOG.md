@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-28 — Revisión de estado
+
+- `tienda/main` en `35b2e55`, CI en verde (run `46085358495`).
+- Se actualiza el índice de ADRs con ADR-011 a ADR-018 (restauración guiada, gastos, descuentos, costo en entradas, reembolsos, licencia, Clara y Taller & Servicio Express).
+- El README refleja POSale funcionalmente completo en Windows, Clara 1.5.1 y el vertical propuesto.
+- Las PR #38 y #39 quedaron cerradas sin merge; sus ramas se conservan.
+- Se registran los pendientes consolidados de POSale y el handoff de Clara.
+
 ## 2026-11-25 — Revisión de estado y documentación
 
 - Se actualiza el índice de ADRs con ADR-003 a ADR-010.
