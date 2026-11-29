@@ -20,6 +20,7 @@
 | [ADR-016](ADR-016-licencia-offline.md) | Licencia offline sin bloqueo | aceptado; verificado en Windows | 2026-11-27 |
 | [ADR-017](ADR-017-clara-independiente.md) | Clara como producto independiente de finanzas personales | aceptado | 2026-11-27 |
 | [ADR-018](ADR-018-taller-servicio-express.md) | Siguiente producto: Taller & Servicio Express | propuesto; requiere aprobación | 2026-11-27 |
+| [ADR-019](ADR-019-congelamiento-extiende-vencimiento.md) | El congelamiento extiende el vencimiento | aceptado; implementado en 1.7.15 | 2026-11-29 |
 | [ADR-000](ADR-000-plantilla.md) | Plantilla | plantilla | — |
 
 ## Reglas
