@@ -80,11 +80,10 @@ Este repositorio es la **fuente de verdad documental** de SistemaMaestro. El có
 
 ## Siguiente paso
 
-**Trabajo activo: gym-dotnet.** Producción en **1.7.14** (healthy, 42 tablas); **1.7.15** con el congelamiento que extiende el vencimiento está **validada en staging** y pendiente de desplegar. El **MFA del owner está activo y verificado** (10 códigos) y el **humo de producción** (alta, pago, acceso y D) pasó con datos temporales. C1 queda pospuesta hasta tener socios reales. El piloto de POSale queda preparado y esperando tienda; Taller & Servicio Express queda en pausa. Ver [`docs/06-referencias/gym-dotnet.md`](docs/06-referencias/gym-dotnet.md).
+**Trabajo activo: gym-dotnet.** Producción en **1.7.15** (desplegado 2026-11-29 12:37, healthy, 42 tablas); incluye D, MFA Base32 y el **congelamiento que extiende el vencimiento** (probado en producción: 7 días → +7). El **MFA del owner está activo y verificado** (10 códigos) y el **humo de producción** pasó con datos temporales. **C1 queda pospuesta** hasta tener socios y vencimientos reales. El piloto de POSale queda preparado y esperando tienda; Taller & Servicio Express queda en pausa. Ver [`docs/06-referencias/gym-dotnet.md`](docs/06-referencias/gym-dotnet.md).
 
-1. Desplegar **1.7.15** en producción con respaldo y rollback.
-2. Probar en producción un **congelamiento de 7 días** y su reanudación; confirmar vencimiento y auditoría.
-3. Evaluar **C1 (cobranza)** cuando existan socios y vencimientos reales.
-4. POSale: el [kit de piloto](docs/09-pendientes/piloto-posale/README.md) está listo; se ejecuta cuando exista tienda.
-5. Taller: [plan de validación](docs/01-plan/taller-plan-validacion.md) documentado y en pausa.
+1. Operar y captar los primeros **socios reales**; medir altas, pagos, accesos y vencimientos.
+2. Reevaluar **C1 (cobranza)** con 30 socios activos o 30 días de operación.
+3. POSale: el [kit de piloto](docs/09-pendientes/piloto-posale/README.md) está listo; se ejecuta cuando exista tienda.
+4. Taller: [plan de validación](docs/01-plan/taller-plan-validacion.md) documentado y en pausa.
 
