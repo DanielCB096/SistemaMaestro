@@ -39,9 +39,9 @@ Fuente de reglas y patrones (identidad, MFA, backups, operación, componentes UI
 - **1.7.14:** desplegado con MSI, respaldo verificado y rollback en `D:\GymRollback\20261129_pre_1.7.14`. `/health` 200, 14/14 módulos, 42 tablas y `audit.view`. El primer MSI se generó sin `wwwroot/index.html` (panel 404); se restauró el frontend y se reconstruyó el MSI. Evidencia: [`despliegue-1.7.14-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.14-2026-11-29.md).
 - **1.7.13:** desplegado el 2026-11-28 con respaldo verificado; sirvió de base para 1.7.14.
 - **Historial de membresía (D):** **desplegado en 1.7.14**. Build 0 errores, **142/142** pruebas; prueba viva en staging OK: alta, dos renovaciones encadenadas, congelar/reanudar, cancelar con motivo, pago y reasignación con crédito; la línea de tiempo del modal mostró fecha, plan, importe, motivo y usuario. El alta con plan ya registra `created`.
-- **MFA del owner:** **activo** desde el 2026-11-29 10:20 con **QR Base32** y **10 códigos nuevos**; los códigos anteriores quedaron inválidos. Pendiente verificar un login completo con la app. La corrección se validó en staging de punta a punta y se desplegó en 1.7.14.
+- **MFA del owner:** **activo y verificado** el 2026-11-29 10:23: login con el código de la app, 10 códigos nuevos intactos y secreto **Base32**. Los códigos anteriores quedaron inválidos. La corrección se validó en staging y se desplegó en 1.7.14.
 - **Cobranza (C1):** rama `feat/collections-shadow` con cobranza en modo aviso y exportación; **no fusionada**.
-- **Siguiente:** login de prueba con la app, humo de acceso/pago, backfill de D y evaluar C1 en sombra.
+- **Siguiente:** humo de acceso/pago, backfill de D y evaluar C1 en sombra.
 
 Documentos de trabajo en el repo `gym-dotnet`:
 

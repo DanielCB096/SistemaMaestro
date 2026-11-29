@@ -80,12 +80,11 @@ Este repositorio es la **fuente de verdad documental** de SistemaMaestro. El có
 
 ## Siguiente paso
 
-**Trabajo activo: gym-dotnet.** Producción en **1.7.14** (desplegado 2026-11-29 10:00, healthy, 42 tablas); incluye D y el arreglo TOTP Base32. El **MFA del owner está activo** con QR Base32 y **10 códigos nuevos**; falta verificar un login con la app. El piloto de POSale queda preparado y esperando tienda; Taller & Servicio Express queda en pausa. Ver [`docs/06-referencias/gym-dotnet.md`](docs/06-referencias/gym-dotnet.md).
+**Trabajo activo: gym-dotnet.** Producción en **1.7.14** (desplegado 2026-11-29 10:00, healthy, 42 tablas); incluye D y el arreglo TOTP Base32. El **MFA del owner está activo y verificado** (login con la app el 2026-11-29 10:23, 10 códigos intactos). El piloto de POSale queda preparado y esperando tienda; Taller & Servicio Express queda en pausa. Ver [`docs/06-referencias/gym-dotnet.md`](docs/06-referencias/gym-dotnet.md).
 
-1. Verificar un **login completo con la app** (cerrar sesión y volver a entrar con el código TOTP).
-2. Completar el **humo** con credenciales reales: acceso de socio y pago de prueba.
-3. Preparar el **backfill marcado** de D y decidir si el congelamiento recorre el vencimiento.
-4. Evaluar **C1 (cobranza)** en modo sombra con `feat/collections-shadow`.
-5. POSale: el [kit de piloto](docs/09-pendientes/piloto-posale/README.md) está listo; se ejecuta cuando exista tienda.
-6. Taller: [plan de validación](docs/01-plan/taller-plan-validacion.md) documentado y en pausa.
+1. Completar el **humo** con credenciales reales: acceso de socio y pago de prueba.
+2. Preparar el **backfill marcado** de D y decidir si el congelamiento recorre el vencimiento.
+3. Evaluar **C1 (cobranza)** en modo sombra con `feat/collections-shadow`.
+4. POSale: el [kit de piloto](docs/09-pendientes/piloto-posale/README.md) está listo; se ejecuta cuando exista tienda.
+5. Taller: [plan de validación](docs/01-plan/taller-plan-validacion.md) documentado y en pausa.
 
