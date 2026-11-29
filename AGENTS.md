@@ -80,10 +80,10 @@ Este repositorio es la **fuente de verdad documental** de SistemaMaestro. El có
 
 ## Siguiente paso
 
-**Trabajo activo: gym-dotnet.** Producción en **1.7.13** (desplegado 2026-11-28, healthy); historial de membresía (D) fusionado a `main` y listo para 1.7.14 con su backfill; falta el humo con credenciales reales. El piloto de POSale queda preparado y esperando tienda; Taller & Servicio Express queda en pausa. Ver [`docs/06-referencias/gym-dotnet.md`](docs/06-referencias/gym-dotnet.md).
+**Trabajo activo: gym-dotnet.** Producción en **1.7.13** (desplegado 2026-11-28, healthy); historial de membresía (D) fusionado a `main` y listo para 1.7.14 con su backfill; el **MFA del owner está desactivado temporalmente** (2026-11-29) porque el secreto TOTP se genera en Base64 y las apps esperan Base32; falta el humo con credenciales reales. El piloto de POSale queda preparado y esperando tienda; Taller & Servicio Express queda en pausa. Ver [`docs/06-referencias/gym-dotnet.md`](docs/06-referencias/gym-dotnet.md).
 
-1. Completar el **humo con credenciales reales** en producción: login del owner con MFA, acceso de socio y pago de prueba.
-2. Preparar **1.7.14 con D** (historial de membresía) y el **backfill marcado**; decidir si el congelamiento recorre el vencimiento.
+1. Completar el **humo con credenciales reales** en producción: login del owner (MFA desactivado temporalmente), acceso de socio y pago de prueba.
+2. Preparar **1.7.14** con D (historial de membresía), la **corrección TOTP Base32** y el **backfill marcado**; decidir si el congelamiento recorre el vencimiento.
 3. Evaluar **C1 (cobranza)** en modo sombra con `feat/collections-shadow`.
 4. POSale: el [kit de piloto](docs/09-pendientes/piloto-posale/README.md) está listo; se ejecuta cuando exista tienda.
 5. Taller: [plan de validación](docs/01-plan/taller-plan-validacion.md) documentado y en pausa.
