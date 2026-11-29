@@ -43,14 +43,16 @@ Fuente de reglas y patrones (identidad, MFA, backups, operación, componentes UI
 - **Historial de membresía (D):** **desplegado en 1.7.14**. Build 0 errores, **142/142** pruebas; prueba viva en staging OK: alta, dos renovaciones encadenadas, congelar/reanudar, cancelar con motivo, pago y reasignación con crédito; la línea de tiempo del modal mostró fecha, plan, importe, motivo y usuario. El alta con plan ya registra `created`. **Backfill:** no aplica, la base no tiene membresías históricas (0).
 - **MFA del owner:** **activo y verificado** el 2026-11-29 10:23: login con el código de la app, 10 códigos nuevos intactos y secreto **Base32**. Los códigos anteriores quedaron inválidos. La corrección se validó en staging y se desplegó en 1.7.14.
 - **Humo de producción:** **aprobado** el 2026-11-29 con un socio temporal: alta con plan, pago/renovación ($500), acceso manual y línea de tiempo de D; datos eliminados y conteos de vuelta en 0. Evidencia: [`pruebas-produccion-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-produccion-2026-11-29.md).
-- **Cobranza (C1):** rama `feat/collections-shadow` con cobranza en modo aviso y exportación; **no fusionada**.
-- **Siguiente:** operar y captar los primeros socios reales; reevaluar C1 con 30 socios activos o 30 días de operación.
+- **Simulación de día real (2026-11-29):** 9 socios, pagos cash/card/transfer, accesos, congelamiento, cancelación y caja ($7,300 esperado vs $7,295 contado). Hallazgos: acceso manual concede a vencidos/cancelados/sin plan sin advertencia, no hay UI de congelar/reanudar y los reportes no exigen permiso granular (STAFF exporta caja). Datos eliminados. Evidencia: [`pruebas-produccion-dia-simulado-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-produccion-dia-simulado-2026-11-29.md).
+- **Cobranza (C1):** rama `feat/collections-shadow` con cobranza en modo aviso y exportación; **pausada** y etiquetada `c1-shadow-pausado-2026-11-29`. Se reevalúa con 30 socios activos o 30 días.
+- **Siguiente:** corregir acceso manual, agregar Congelar/Reanudar a la UI y cerrar permisos de reportes; después operar y captar socios.
 
 Documentos de trabajo en el repo `gym-dotnet`:
 
 - [`docs/pruebas-staging-2026-11-28.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-staging-2026-11-28.md)
 - [`docs/pruebas-staging-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-staging-2026-11-29.md)
 - [`docs/pruebas-produccion-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-produccion-2026-11-29.md)
+- [`docs/pruebas-produccion-dia-simulado-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-produccion-dia-simulado-2026-11-29.md)
 - [`docs/despliegue-1.7.13-2026-11-28.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.13-2026-11-28.md)
 - [`docs/despliegue-1.7.14-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.14-2026-11-29.md)
 - [`docs/despliegue-1.7.15-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.15-2026-11-29.md)
