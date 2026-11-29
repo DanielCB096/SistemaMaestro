@@ -80,9 +80,9 @@ Este repositorio es la **fuente de verdad documental** de SistemaMaestro. El có
 
 ## Siguiente paso
 
-**Trabajo activo: gym-dotnet.** Producción en **1.7.14** (desplegado 2026-11-29 10:00, healthy, 42 tablas); incluye D y el arreglo TOTP Base32. El **MFA del owner está desactivado temporalmente** para reconfigurarlo con QR Base32 y 10 códigos nuevos. El piloto de POSale queda preparado y esperando tienda; Taller & Servicio Express queda en pausa. Ver [`docs/06-referencias/gym-dotnet.md`](docs/06-referencias/gym-dotnet.md).
+**Trabajo activo: gym-dotnet.** Producción en **1.7.14** (desplegado 2026-11-29 10:00, healthy, 42 tablas); incluye D y el arreglo TOTP Base32. El **MFA del owner está activo** con QR Base32 y **10 códigos nuevos**; falta verificar un login con la app. El piloto de POSale queda preparado y esperando tienda; Taller & Servicio Express queda en pausa. Ver [`docs/06-referencias/gym-dotnet.md`](docs/06-referencias/gym-dotnet.md).
 
-1. Reconfigurar **MFA** en Seguridad (QR Base32 y 10 códigos nuevos) y verificar un login con la app.
+1. Verificar un **login completo con la app** (cerrar sesión y volver a entrar con el código TOTP).
 2. Completar el **humo** con credenciales reales: acceso de socio y pago de prueba.
 3. Preparar el **backfill marcado** de D y decidir si el congelamiento recorre el vencimiento.
 4. Evaluar **C1 (cobranza)** en modo sombra con `feat/collections-shadow`.
