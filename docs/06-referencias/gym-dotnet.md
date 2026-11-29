@@ -35,17 +35,17 @@ Fuente de reglas y patrones (identidad, MFA, backups, operación, componentes UI
 
 ## Estado 2026-11-29
 
-- **Producción:** servicio `centrofitgymservice` en **1.7.15**, healthy desde el 2026-11-29 12:37.
+- **Producción:** servicio `centrofitgymservice` en **1.7.16**, healthy desde el 2026-11-29 14:46.
 - **1.7.15:** congelamiento que **extiende el vencimiento** por los días reales (ventana 7–30, sin prorrateo). Desplegado con respaldo y rollback; prueba real de 7 días → `2026-12-29 → 2027-01-05`; datos temporales eliminados. Evidencia: [`despliegue-1.7.15-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.15-2026-11-29.md).
+- **1.7.16:** corrige los hallazgos de la simulación: acceso manual validado (excepción auditada), **Congelar/Reanudar** en la UI y permisos granulares de reportes (incluye listado/borrado de programados). **174/174** pruebas, build de frontend y verificación en producción; datos temporales eliminados. Evidencia: [`despliegue-1.7.16-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.16-2026-11-29.md).
 - **1.7.14:** desplegado con MSI, respaldo verificado y rollback en `D:\GymRollback\20261129_pre_1.7.14`. `/health` 200, 14/14 módulos, 42 tablas y `audit.view`. El primer MSI se generó sin `wwwroot/index.html` (panel 404); se restauró el frontend y se reconstruyó el MSI. Evidencia: [`despliegue-1.7.14-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.14-2026-11-29.md).
-- **1.7.15:** congelamiento que **extiende el vencimiento** por los días reales (ventana 7–30, sin prorrateo). Validado en staging: 7 días → +7, 6 días rechazado, reanudación inmediata abona 0; **150/150** pruebas. MSI de 48.36 MB listo; **pendiente desplegar**.
 - **1.7.13:** desplegado el 2026-11-28 con respaldo verificado; sirvió de base para 1.7.14.
 - **Historial de membresía (D):** **desplegado en 1.7.14**. Build 0 errores, **142/142** pruebas; prueba viva en staging OK: alta, dos renovaciones encadenadas, congelar/reanudar, cancelar con motivo, pago y reasignación con crédito; la línea de tiempo del modal mostró fecha, plan, importe, motivo y usuario. El alta con plan ya registra `created`. **Backfill:** no aplica, la base no tiene membresías históricas (0).
 - **MFA del owner:** **activo y verificado** el 2026-11-29 10:23: login con el código de la app, 10 códigos nuevos intactos y secreto **Base32**. Los códigos anteriores quedaron inválidos. La corrección se validó en staging y se desplegó en 1.7.14.
 - **Humo de producción:** **aprobado** el 2026-11-29 con un socio temporal: alta con plan, pago/renovación ($500), acceso manual y línea de tiempo de D; datos eliminados y conteos de vuelta en 0. Evidencia: [`pruebas-produccion-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-produccion-2026-11-29.md).
-- **Simulación de día real (2026-11-29):** 9 socios, pagos cash/card/transfer, accesos, congelamiento, cancelación y caja ($7,300 esperado vs $7,295 contado). Hallazgos: acceso manual concede a vencidos/cancelados/sin plan sin advertencia, no hay UI de congelar/reanudar y los reportes no exigen permiso granular (STAFF exporta caja). Datos eliminados. Evidencia: [`pruebas-produccion-dia-simulado-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-produccion-dia-simulado-2026-11-29.md).
+- **Simulación de día real (2026-11-29):** 9 socios, pagos cash/card/transfer, accesos, congelamiento, cancelación y caja ($7,300 esperado vs $7,295 contado). Hallazgos **corregidos en 1.7.16**: acceso manual validado, UI de congelar/reanudar y permisos granulares de reportes. Datos eliminados. Evidencia: [`pruebas-produccion-dia-simulado-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-produccion-dia-simulado-2026-11-29.md).
 - **Cobranza (C1):** rama `feat/collections-shadow` con cobranza en modo aviso y exportación; **pausada** y etiquetada `c1-shadow-pausado-2026-11-29`. Se reevalúa con 30 socios activos o 30 días.
-- **Siguiente:** corregir acceso manual, agregar Congelar/Reanudar a la UI y cerrar permisos de reportes; después operar y captar socios.
+- **Siguiente:** operar y captar los primeros socios reales; reevaluar C1 con 30 socios activos o 30 días de operación.
 
 Documentos de trabajo en el repo `gym-dotnet`:
 
@@ -55,7 +55,9 @@ Documentos de trabajo en el repo `gym-dotnet`:
 - [`docs/pruebas-produccion-dia-simulado-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-produccion-dia-simulado-2026-11-29.md)
 - [`docs/despliegue-1.7.13-2026-11-28.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.13-2026-11-28.md)
 - [`docs/despliegue-1.7.14-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.14-2026-11-29.md)
+- [`docs/pruebas-staging-2026-11-29-hallazgos.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-staging-2026-11-29-hallazgos.md)
 - [`docs/despliegue-1.7.15-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.15-2026-11-29.md)
+- [`docs/despliegue-1.7.16-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.16-2026-11-29.md)
 - [`docs/release-1.7.13.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/release-1.7.13.md)
 - [`docs/handoff-casa.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/handoff-casa.md)
 - [`docs/pendientes.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pendientes.md)
