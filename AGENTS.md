@@ -80,10 +80,10 @@ Este repositorio es la **fuente de verdad documental** de SistemaMaestro. El có
 
 ## Siguiente paso
 
-**Trabajo activo: gym-dotnet.** Producción en **1.7.13** (desplegado 2026-11-28, healthy); **1.7.14** con D (historial de membresía) y la corrección TOTP Base32 está **validado en staging** y pendiente de desplegar. El MFA del owner se desactivó y reactivó el 2026-11-29 usando códigos de respaldo (quedan 8), porque 1.7.13 genera el secreto en Base64; se reconfigura con QR tras 1.7.14. El piloto de POSale queda preparado y esperando tienda; Taller & Servicio Express queda en pausa. Ver [`docs/06-referencias/gym-dotnet.md`](docs/06-referencias/gym-dotnet.md).
+**Trabajo activo: gym-dotnet.** Producción en **1.7.14** (desplegado 2026-11-29 10:00, healthy, 42 tablas); incluye D y el arreglo TOTP Base32. El **MFA del owner está desactivado temporalmente** para reconfigurarlo con QR Base32 y 10 códigos nuevos. El piloto de POSale queda preparado y esperando tienda; Taller & Servicio Express queda en pausa. Ver [`docs/06-referencias/gym-dotnet.md`](docs/06-referencias/gym-dotnet.md).
 
-1. Desplegar **1.7.14** en producción en una ventana con UAC, con respaldo y rollback.
-2. Tras el despliegue, reconfigurar **MFA** en Seguridad (QR Base32 y 10 códigos nuevos) y completar el humo (login, acceso, pago).
+1. Reconfigurar **MFA** en Seguridad (QR Base32 y 10 códigos nuevos) y verificar un login con la app.
+2. Completar el **humo** con credenciales reales: acceso de socio y pago de prueba.
 3. Preparar el **backfill marcado** de D y decidir si el congelamiento recorre el vencimiento.
 4. Evaluar **C1 (cobranza)** en modo sombra con `feat/collections-shadow`.
 5. POSale: el [kit de piloto](docs/09-pendientes/piloto-posale/README.md) está listo; se ejecuta cuando exista tienda.
