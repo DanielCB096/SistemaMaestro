@@ -513,6 +513,39 @@ Tras la revisión de las tres IAs se cerró el juego antes de empezar el tercero
 
 Pendiente: playtest humano del build.
 
+## Tercer juego — Power Grid (completado)
+
+Puzzle determinista con modelo puro, evaluador de energía y presentación
+separada, siguiendo la recomendación de las tres IAs.
+
+### Rebanadas
+
+| Rebanada | Intentos | Tiempo | Resultado |
+|---|---|---|---|
+| 1 — núcleo + nivel 1 | 2 | 227 s | `GridNode`, `PowerGridModel`, `PowerEvaluator`, nivel 1 |
+| Corrección de coordenadas | 1 | — | El modelo conecta vecinos a distancia 1; el nivel usaba 2 |
+| 2 — menú + nivel 2 | 2 | 234 s | Menú, bifurcación con tee y 2 receptores |
+
+### Verificación
+
+| Prueba | Resultado |
+|---|---|
+| Edit Mode | **12/12** (puertos, rotación, BFS, bifurcación, reset) |
+| Play Mode | **8/8** (nivel 1, victoria, reinicio, menú, nivel 2) |
+| Build Windows x64 | **0 errores, 0 warnings** |
+| Smoke test del build | **PASS** |
+| Rendimiento (5 corridas) | Mediana **429 FPS**, p1 mediana **218**, 0 errores |
+| Baseline + verificador | `projects/power-grid/docs/perf_baseline.json` → PASS |
+| Capturas | Menú y nivel 2 en el ejecutable |
+
+- Build: `projects/power-grid/Builds/PowerGrid/PowerGrid.exe`.
+- Commit: `267e6e5`.
+
+### Pendiente de Power Grid
+
+- Playtest humano.
+- El nivel 2 se verificó por lógica y captura; falta una sesión jugada.
+
 ### Evaluación de las IAs (2026-11-30)
 
 - Las tres coinciden: repetibilidad **prometedora pero no demostrada** con n=2.
