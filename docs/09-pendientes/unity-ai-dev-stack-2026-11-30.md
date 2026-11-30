@@ -430,6 +430,23 @@ Fallos encontrados durante la tarea (no del agente):
 
 Commit: `5cd9de7`.
 
+### Menú de inicio y UX (2026-11-30)
+
+- El agente implementó el menú en **1 intento efectivo** (~84 s) y **0
+  intervenciones humanas sobre el código**.
+- Menú al iniciar: título `CRYSTAL EXPLORER`, instrucción y pista, fondo
+  semitransparente, HUD oculto e input del jugador deshabilitado.
+- Enter inicia el nivel 1; tras la victoria del nivel 2, Enter vuelve al menú.
+- R y N solo funcionan fuera del menú.
+- Niveles 1 y 2 conservan su comportamiento.
+- Pruebas: **9 Edit Mode + 12 Play Mode** (3 nuevas del menú), todas en verde.
+- Build Windows x64 con 0 errores y 0 warnings; menú verificado en el ejecutable.
+- Incidente de proceso: un `Select-Object -First` cortó la primera ejecución del
+  agente a los 66 s; se relanzó redirigiendo la salida a archivo. Quedó registrado
+  como `ENV-007` en la skill `unity-pitfalls`.
+
+Commit: `5bda5cb`.
+
 ### Pendiente del piloto
 
 - Añadir una pantalla de reinicio explícita y condición de derrota (opcional).
