@@ -3,7 +3,7 @@
 ## 2026-11-30 - Núcleo delgado: licencias compartidas
 
 - Primer repositorio del núcleo (`sistema-maestro-core`) con licencias offline firmadas, compatibilidad con POSale y CLI de emisión.
-- 13 pruebas y paquete NuGet local; sin integrar todavía en productos.
+- 13 pruebas, CLI y paquete NuGet como artefacto de CI en <https://github.com/DanielCB096/sistema-maestro-core>; sin integrar todavía en productos.
 - Decisión y alcance en ADR-021; siguiente rebanada: manifiesto de versión.
 
 

@@ -3,6 +3,7 @@
 - **Fecha:** 2026-11-30
 - **Estado:** Aceptado; implementación inicial
 - **Hito:** Núcleo SistemaMaestro
+- **Repositorio:** <https://github.com/DanielCB096/sistema-maestro-core>
 
 ## Contexto
 

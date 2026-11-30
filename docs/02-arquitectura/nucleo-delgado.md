@@ -1,7 +1,8 @@
 # Núcleo delgado de SistemaMaestro
 
 **Fecha:** 2026-11-30
-**Estado:** propuesto; primera rebanada en implementación.
+**Estado:** licencias 0.1.0 implementadas; integración pendiente.
+**Repo:** <https://github.com/DanielCB096/sistema-maestro-core> (tag `v0.1.0`).
 **Decisión:** [ADR-021](../07-decisiones/ADR-021-nucleo-licencias.md).
 
 ## Principio
