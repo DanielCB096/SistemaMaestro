@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30 - Diseño del panel del dueño
+
+- Tres IAs debatieron app Windows, panel LAN y alternativas; se elige app Windows de solo lectura.
+- Lee `health.json` de los tres productos, con semáforo, licencia, respaldo y avisos.
+- LAN/PWA queda como fase 2 con emparejamiento y HTTPS válido; no en el MVP.
+- Diseño y criterios en `docs/03-producto/panel-dueno.md` y ADR-024.
+
+
 ## 2026-11-30 - Los tres productos publican health.json
 
 - POSale escribe `health.json` al arrancar con licencia y último respaldo; 552 pruebas.
