@@ -494,11 +494,34 @@ de visión y oclusión por raycast.
 
 Commit: `8d6ee98`.
 
-### Pendiente de Lights Out Maze
+### Cierre de Lights Out Maze
 
-- Playtest humano completo del build.
-- Baseline de rendimiento propia del segundo juego.
-- Captura visual del nivel 2 (las pruebas lo cubren, falta evidencia de imagen).
+Tras la revisión de las tres IAs se cerró el juego antes de empezar el tercero.
+
+- **Rendimiento:** 5 corridas con sonda en el build. Mediana 941.12 FPS,
+  p1 mediana 681.38, mínimo p1 446.17, 0 errores. Baseline en
+  `projects/lights-out/docs/perf_baseline.json`.
+- **Smoke test del build:** `tools/validation/check-build.ps1` arranca el
+  ejecutable, comprueba que sigue vivo y escanea `Player.log` sin excepciones.
+  Resultado: PASS.
+- **Captura del nivel 2 en el build:** HUD `Nivel 2 - A salvo`, barrera roja,
+  dos placas amarillas y guardias.
+- **Flag `-level2`:** permite arrancar directo en el nivel 2 para smoke tests y
+  capturas.
+- **Verificador de umbrales:** `check-perf.ps1` con la baseline propia → PASS.
+- Commits: `8be25d9` (cierre y smoke), `0e4b913` (scaffold de Power Grid).
+
+Pendiente: playtest humano del build.
+
+### Evaluación de las IAs (2026-11-30)
+
+- Las tres coinciden: repetibilidad **prometedora pero no demostrada** con n=2.
+- Claude y Gemini piden cerrar el segundo juego antes del tercero; ChatGPT
+  acepta avanzar con Power Grid como prueba de control.
+- Recomendaciones aplicadas: baseline con 5 corridas, smoke test de build,
+  captura del nivel 2 y cierre del juego.
+- Pendiente de adoptar: métricas de coste, clasificación de intervenciones por
+  causa y tasa de defectos escapados.
 
 ### Pendiente del piloto
 
