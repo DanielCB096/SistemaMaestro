@@ -1,7 +1,7 @@
 # Núcleo delgado de SistemaMaestro
 
 **Fecha:** 2026-11-30
-**Estado:** licencias y reporte de salud integrados en los tres productos; manifiesto en POSale y disponible para los demás.
+**Estado:** licencias y reporte de salud integrados en los cuatro productos; manifiesto en POSale y disponible para los demás.
 **Repo:** <https://github.com/DanielCB096/sistema-maestro-core> (tag `v0.1.0`).
 **Decisión:** [ADR-021](../07-decisiones/ADR-021-nucleo-licencias.md).
 
@@ -20,7 +20,7 @@ es estable y no arrastra la base de datos ni la UI de un producto.
 | 1. Licencias | Formato firmado, verificación, prueba, avisos | **En implementación** |
 | 2. Manifiesto de versión | Versión, esquema, hash, firma y rollback | Después |
 | 3. Contrato de respaldo/salud | `health.json`, resumen de licencia y respaldo | **Implementado 0.3.0** |
-| 4. Panel del dueño | App Windows que lee `health.json` | **Implementado** (WPF 0.1.0) |
+| 4. Panel del dueño | App Windows que lee `health.json` | **Implementado** (WPF 0.2.0) |
 
 ## Fuera de alcance
 
@@ -28,7 +28,7 @@ es estable y no arrastra la base de datos ni la UI de un producto.
 - Un motor de base de datos o un esquema universal.
 - Un shell de UI compartido.
 - CFDI, nómina o contabilidad.
-- Reemplazar las reglas de negocio de POSale, Centro Fit o Taller.
+- Reemplazar las reglas de negocio de POSale, Centro Fit, Taller o Estilo Maestro.
 
 ## Rebanada 1 — Licencias
 

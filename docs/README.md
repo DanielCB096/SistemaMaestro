@@ -24,6 +24,7 @@
 - [Piloto](03-producto/piloto.md)
 - [Taller & Servicio Express](03-producto/taller-servicio-express.md)
 - [Panel del dueño](03-producto/panel-dueno.md)
+- [Estilo Maestro](03-producto/estilo-maestro.md)
 - [Debate: siguiente rebanada](03-producto/debate-siguiente-rebanada-2026-11-30.md)
 - [Debate: cuarto sistema](03-producto/debate-cuarto-sistema-2026-11-30.md)
 
@@ -75,6 +76,7 @@
 - [ADR-022 - Manifiesto de versión](07-decisiones/ADR-022-manifiesto-version.md)
 - [ADR-023 - Reporte de salud](07-decisiones/ADR-023-reporte-salud.md)
 - [ADR-024 - Panel del dueño](07-decisiones/ADR-024-panel-dueno.md)
+- [ADR-025 - Estilo Maestro](07-decisiones/ADR-025-estilo-maestro.md)
 - [Clara — finanzas personales del dueño](03-producto/clara-finanzas.md)
 - [Plantilla](07-decisiones/ADR-000-plantilla.md)
 

@@ -1,21 +1,21 @@
 # Panel del dueño — diseño
 
 **Fecha:** 2026-11-30
-**Estado:** implementado en WPF 0.1.0 (2026-11-30); pendiente MSI, icono, firma y piloto.
+**Estado:** implementado en WPF 0.2.0 (2026-11-30) con cuatro productos; pendiente MSI, icono, firma y piloto.
 **Repositorio:** <https://github.com/DanielCB096/panel-dueno>
 **Decisión:** [ADR-024](../07-decisiones/ADR-024-panel-dueno.md).
 
 ## Problema
 
-El dueño tiene POSale, Centro Fit y Taller en la misma PC, pero no tiene una
-vista única de:
+El dueño tiene POSale, Centro Fit, Taller y Estilo Maestro en la misma PC, pero
+no tiene una vista única de:
 
 - qué producto está instalado y en qué versión,
 - si la licencia está activa o en prueba,
 - cuándo fue el último respaldo **verificado**,
 - qué requiere atención.
 
-Los tres productos ya escriben `health.json`; falta un lector común.
+Los cuatro productos escriben `health.json`; el panel los lee y los resume.
 
 ## Debate de las IAs
 
@@ -35,7 +35,8 @@ token revocable, HTTPS válido y firewall solo en red privada.
 ```text
 POSale ─┐
 Centro Fit ─┼─ health.json ──> %ProgramData%\SistemaMaestro\health\
-Taller ─┘                         │
+Taller ─┤                         │
+Estilo ─┘                         │
                                   ▼
                         Panel del dueño (Windows)
                         lectura, reglas y semáforo
@@ -48,8 +49,8 @@ Taller ─┘                         │
   2. `%ProgramData%\SistemaMaestro\instances.json` para instalaciones con rutas
      personalizadas.
   3. Selector manual de carpeta para soporte.
-- **Publicación:** implementada. Taller 0.4.1, POSale y Centro Fit escriben
-  `taller.json`, `posale.json` y `centrofit.json` en `%ProgramData%\SistemaMaestro\health\`
+- **Publicación:** implementada. Taller 0.4.1, POSale, Centro Fit y Estilo Maestro
+  escriben `taller.json`, `posale.json`, `centrofit.json` y `estilo.json` en `%ProgramData%\SistemaMaestro\health\`
   al arrancar, al respaldar y al cambiar licencia. Si no hay permiso, el producto
   sigue funcionando y el panel muestra gris. `instances.json` queda para rutas
   personalizadas.
@@ -106,12 +107,13 @@ Si solo lo abren cuando soporte se lo pide, no se invierte en la versión LAN.
 4. **Instalador MSI** y guía de instalación. — Guía lista; MSI pendiente.
 5. **Piloto con 3 dueños**; decidir LAN después.
 
-## Implementación 0.1.0
+## Implementación 0.2.0
 
 - Repo `panel-dueno`: WPF sobre `net10.0-windows`, lógica en `PanelDueno.Logic` y 8 pruebas.
 - Lee `%ProgramData%\SistemaMaestro\health\` o una carpeta elegida; `instances.json` para rutas propias.
 - Semáforo global, tarjetas, avisos, “qué hacer” y copiar diagnóstico sin datos sensibles.
-- Verificado en vivo con el reporte real de Taller y con tres reportes de ejemplo.
+- Verificado en vivo con los reportes reales de Taller y Estilo Maestro, y con reportes de ejemplo.
+- Agregar un producto exige sumarlo a `PanelLoader.KnownProducts` y a sus pruebas.
 - Pendiente: MSI, icono, firma de código y piloto.
 
 ## Riesgos

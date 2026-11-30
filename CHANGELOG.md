@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30 - Estilo Maestro 0.1.0
+
+- Cuarto producto: barberías y estéticas con agenda, cobro, comisiones y caja.
+- ASP.NET Core + SQLite + React, núcleo 0.4.0; 10 pruebas; tag v0.1.0.
+- Panel del dueño 0.2.0 con cuatro productos y `estilo.json`.
+- ADR-025 y página de producto; validación de campo pendiente.
+
+
 ## 2026-11-30 - Debate del cuarto sistema
 
 - ChatGPT, Claude y Gemini, dos rondas: HVAC, estéticas y lavanderías.

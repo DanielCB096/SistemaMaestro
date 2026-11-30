@@ -1,0 +1,59 @@
+# Estilo Maestro
+
+**Tipo:** cuarto producto de la suite.
+**Estado:** MVP 0.1.0 implementado el 2026-11-30; pendiente validación de campo y piloto.
+**Repositorio:** <https://github.com/DanielCB096/estilo-maestro>
+**Nicho inicial:** barberías y estéticas establecidas, de 4 a 8 estaciones y con PC en recepción.
+
+## Problema
+
+- Comisiones calculadas a mano y discutidas cada quincena.
+- Caja que no cuadra y robo hormiga de productos.
+- Turnos anotados en papel o WhatsApp, sin historial.
+- Software en la nube que deja de cobrar cuando falla el internet.
+
+## Alcance del MVP
+
+1. Agenda del día por empleado, con cliente y servicio.
+2. Cobro de servicios y productos con folio y ticket.
+3. Comisión automática por línea, reporte por periodo y liquidación.
+4. Caja con fondo, gastos, retiros y corte con diferencia.
+5. Licencia, respaldo verificado y `health.json` del núcleo.
+
+## Reglas
+
+- Dinero en centavos enteros.
+- Venta atómica: venta, líneas, stock y turno en una transacción.
+- Servicio: cantidad 1. Producto: limitado por stock.
+- La comisión se congela en la venta.
+- Un día solo puede tener un corte cerrado.
+- La licencia nunca bloquea.
+
+## Stack
+
+- ASP.NET Core `net10.0` + SQLite + React/Vite.
+- Mismo patrón que Taller: servicio local, front compilado y API.
+- Núcleo `sistema-maestro-core` 0.4.0 como submódulo.
+
+## Lo que no incluye
+
+- Reservas en línea, recordatorios por API de WhatsApp, app para estilistas.
+- Sincronización multi-dispositivo o nube.
+- Lealtad, nómina, CFDI o inventario avanzado.
+- Integración de Odoo, ERPNext o Cal.com.
+
+## Validación pendiente
+
+Antes de vender:
+
+- 15 visitas a estéticas/barberías con 4+ estaciones y PC.
+- Maqueta o demo con comisiones reales y ticket térmico.
+- Meta: 4 preventas con $500 de anticipo.
+- Cancelar si hay menos de 4 anticipos o más de 70% sin PC en recepción.
+
+## Métricas del MVP
+
+- 10 pruebas de reglas en verde.
+- Venta de $400 con comisión de $106 verificada en vivo.
+- Corte de $850 esperado y contado con diferencia $0.
+- `health.json` y `estilo.json` publicados para el panel.

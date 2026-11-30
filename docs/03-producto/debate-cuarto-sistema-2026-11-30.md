@@ -3,7 +3,7 @@
 - **Fecha:** 2026-11-30
 - **Modelos:** ChatGPT (mercado y monetización), Claude (arquitectura y esfuerzo), Gemini (operación y UX)
 - **Método:** dos rondas; propuestas independientes y crítica cruzada.
-- **Estado:** recomendación para validar en campo; no se escribe código todavía.
+- **Estado:** aprobado; MVP 0.1.0 construido (ADR-025). La validación de campo sigue pendiente.
 
 ## Pregunta
 
