@@ -3,6 +3,7 @@
 **Tipo:** cuarto producto de la suite.
 **Estado:** MVP 0.1.0 implementado el 2026-11-30; pendiente validación de campo y piloto.
 **Repositorio:** <https://github.com/DanielCB096/estilo-maestro>
+**Commit del MVP:** `1bd01da` (ajuste `8131aa6`); CI verde.
 **Nicho inicial:** barberías y estéticas establecidas, de 4 a 8 estaciones y con PC en recepción.
 
 ## Problema
@@ -43,6 +44,9 @@
 - Integración de Odoo, ERPNext o Cal.com.
 
 ## Validación pendiente
+
+Guion y criterios en [estilo-validacion.md](../09-pendientes/estilo-validacion.md).
+
 
 Antes de vender:
 

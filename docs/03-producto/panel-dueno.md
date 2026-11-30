@@ -109,6 +109,8 @@ Si solo lo abren cuando soporte se lo pide, no se invierte en la versión LAN.
 
 ## Implementación 0.2.0
 
+Commit `3488bac`, tag `v0.2.0`, CI verde. Incluye `estilo.json`.
+
 - Repo `panel-dueno`: WPF sobre `net10.0-windows`, lógica en `PanelDueno.Logic` y 8 pruebas.
 - Lee `%ProgramData%\SistemaMaestro\health\` o una carpeta elegida; `instances.json` para rutas propias.
 - Semáforo global, tarjetas, avisos, “qué hacer” y copiar diagnóstico sin datos sensibles.
