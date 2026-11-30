@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30 - Centro Fit usa el núcleo de licencias
+
+- Centro Fit integra `SistemaMaestro.Core` como submódulo, con `/api/license`, servicio de licencia y página de importación.
+- Prueba de 30 días, avisos y permiso `admin.settings`; nunca bloquea accesos ni operación.
+- 143 pruebas en GymService. POSale también verifica el manifiesto firmado (550 pruebas).
+- Los tres productos del catálogo usan el mismo núcleo de licencias.
+
+
 ## 2026-11-30 - POSale usa el núcleo de licencias
 
 - POSale integra `SistemaMaestro.Core` como submódulo y `LicenciaFirma` como adaptador, conservando el formato `.poslic` y las licencias ya emitidas.
