@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-30 - Taller pausado tras el MVP 0.2.0
+
+- Taller & Servicio Express queda funcional en `v0.2.0` (aprobación de cotización, devoluciones, 27 pruebas) y pausado hasta el piloto.
+- No se agregan funciones nuevas; el siguiente paso es instalarlo en 3 talleres y validar durante 14 días.
+
+
 ## 2026-11-30 - Taller 0.2.0: aprobación de cotización implementada
 
 - Estados `esperando_aprobacion` y `rechazado`, versiones de cotización y registro de decisión.
