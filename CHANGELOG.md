@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-30 - Reporte de salud 0.3.0
+
+- Contrato `health.json` con producto, versión, esquema, licencia, último respaldo y avisos.
+- CLI `health show/verify/backup`; 29 pruebas en el núcleo. Sin integrar todavía en productos.
+
+
 ## 2026-11-30 - Centro Fit usa el núcleo de licencias
 
 - Centro Fit integra `SistemaMaestro.Core` como submódulo, con `/api/license`, servicio de licencia y página de importación.

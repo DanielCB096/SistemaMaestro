@@ -1,7 +1,7 @@
 # Núcleo delgado de SistemaMaestro
 
 **Fecha:** 2026-11-30
-**Estado:** licencias integradas en Taller, POSale y Centro Fit; manifiesto implementado en POSale y disponible para los demás.
+**Estado:** licencias integradas en Taller, POSale y Centro Fit; manifiesto en POSale; reporte de salud 0.3.0 implementado sin integrar.
 **Repo:** <https://github.com/DanielCB096/sistema-maestro-core> (tag `v0.1.0`).
 **Decisión:** [ADR-021](../07-decisiones/ADR-021-nucleo-licencias.md).
 
@@ -19,7 +19,7 @@ es estable y no arrastra la base de datos ni la UI de un producto.
 |---|---|---|
 | 1. Licencias | Formato firmado, verificación, prueba, avisos | **En implementación** |
 | 2. Manifiesto de versión | Versión, esquema, hash, firma y rollback | Después |
-| 3. Contrato de respaldo/salud | `BackupInfo`, `HealthSnapshot`, verificación | Después |
+| 3. Contrato de respaldo/salud | `health.json`, resumen de licencia y respaldo | **Implementado 0.3.0** |
 | 4. Panel del dueño | Agregados de varios productos | Solo cuando haya datos reales |
 
 ## Fuera de alcance
@@ -96,6 +96,13 @@ sistema-maestro verify --public public.pem --file licencia.sml --product taller
 - CLI `manifest create` / `manifest verify`.
 - Evaluador: actualización disponible, respaldo por esquema y rechazo de downgrade.
 - No descarga ni instala: cada producto conserva su instalador y rollback.
+
+## Reporte de salud 0.3.0
+
+- `health.json` con producto, versión, esquema, licencia, último respaldo y avisos.
+- `HealthCodec` valida, lee y calcula SHA-256/tamaño del respaldo.
+- CLI `health show`, `health verify`, `health backup`.
+- No se firma ni se envía solo: es local y lo lee soporte/panel.
 
 ## Siguientes rebanadas
 
