@@ -11,7 +11,7 @@ cd C:\proyectos\estilo-maestro
 ./empaquetar-piloto.ps1
 ```
 
-Genera `artifacts\piloto\EstiloMaestro-0.3.1-win-x64.zip` con:
+Genera `artifacts\piloto\EstiloMaestro-0.4.0-win-x64.zip` con:
 
 - `EstiloMaestro.exe` autocontenido.
 - `wwwroot` del front.

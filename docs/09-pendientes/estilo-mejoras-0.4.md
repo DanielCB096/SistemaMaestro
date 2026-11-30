@@ -1,7 +1,8 @@
 # Estilo Maestro — mejoras después de la instalación
 
 - **Fecha:** 2026-11-30
-- **Versión probada:** 0.3.1 instalada en `C:\EstiloMaestro`
+- **Versión probada:** 0.4.0 instalada en `C:\EstiloMaestro`
+- **Actualizado:** 2026-11-30; clientes, reposición y reportes ya implementados
 - **Origen:** recorrido completo de instalación limpia, demo y panel del dueño
 
 ## Lo que la instalación reveló y ya se corrigió
@@ -19,16 +20,23 @@
 | Sin icono en la pestaña | `favicon.svg` |
 | Cerrar caja se podía intentar sin PIN | Botón deshabilitado hasta capturar el PIN |
 
+## Completado en 0.4.0
+
+| Mejora | Evidencia |
+|---|---|
+| **Directorio de clientes** con visitas, total e historial | Cliente Carlos Ramírez con venta y cita ligadas |
+| **Reposición de productos** con stock bajo | Peine de madera de 2 a 5; aviso ≤ 3 |
+| **Reporte por periodo** con empleado, servicio, día y CSV | Reporte del día con $510 y $96 de comisión |
+| **Migración con datos existentes** | 0.3.1 → 0.4.0 conservó la venta E-000001 y la caja |
+
 ## Pendientes priorizados
 
 ### P1 — Para poder operar una semana real
 
 | # | Mejora | Por qué | Esfuerzo | Criterio |
 |---|---|---|---|---|
-| 1 | **Directorio de clientes** con historial de visitas y teléfono | Hoy el nombre se escribe en cada turno; el dueño no puede ver “la última vez que vino” | M | Buscar por nombre o teléfono y ver sus últimos 10 servicios |
-| 2 | **Reposición de productos** y aviso de stock bajo | Solo se captura stock inicial; no hay forma de reabastecer | S | Entrada de stock con motivo y aviso cuando queda ≤3 |
-| 3 | **Reporte semanal/mensual** por empleado y servicio, con exportación | Solo existe el día; el dueño necesita ver la semana | M | Ventas, comisiones y ticket promedio de un rango |
-| 4 | **Respaldo automático diario** | Hoy el respaldo es manual | S | Un respaldo por día al abrir y aviso si falla |
+| 1 | **Respaldo automático diario** | Hoy el respaldo es manual | S | Un respaldo por día al abrir y aviso si falla |
+| 2 | **Recordatorio local de turnos** | Reduce ausencias sin depender de WhatsApp | M | Aviso en la agenda del día y del siguiente |
 
 ### P2 — Calidad de operación
 
@@ -53,9 +61,12 @@
 
 ## Recomendación
 
-Antes de agregar propinas o recordatorios, construir **clientes + reposición +
-reporte semanal**. Son los tres huecos que un dueño nota en la primera semana y
-los que más soporte evitan.
+El siguiente bloque debería ser **respaldo automático diario + validación de
+empalme de turnos + cancelar con motivo**. Son cambios pequeños que evitan
+pérdidas y pleitos; después, propinas y recordatorios.
+
+La validación de campo con 15 visitas y 4 preventas sigue siendo la puerta para
+el release público, no una función más.
 
 ## Lo que no se debe hacer todavía
 

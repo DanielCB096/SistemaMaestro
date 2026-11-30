@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-30 - Estilo Maestro 0.4.0
+
+- Clientes con historial, visitas y total; turnos y ventas ligados al cliente.
+- Reposición de stock con motivo y aviso de stock bajo.
+- Reportes por rango con desglose por empleado, servicio y día; exportación CSV.
+- Esquema v3; 24 pruebas; migración verificada desde 0.3.1 con ventas existentes.
+- Tag `v0.4.0`.
+
+
 ## 2026-11-30 - Estilo Maestro 0.3.1 instalado
 
 - Configuración inicial guiada: negocio, dueño, PIN y catálogo de ejemplo opcional.
