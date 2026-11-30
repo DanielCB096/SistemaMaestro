@@ -1,9 +1,9 @@
 # Estilo Maestro
 
 **Tipo:** cuarto producto de la suite.
-**Estado:** MVP 0.1.1 implementado el 2026-11-30; pendiente validación de campo y piloto.
+**Estado:** MVP 0.2.0 implementado el 2026-11-30; pendiente validación de campo y piloto.
 **Repositorio:** <https://github.com/DanielCB096/estilo-maestro>
-**Commit del MVP:** `4e8c07a`, tag `v0.1.1`; CI verde.
+**Commit del MVP:** `a353f37`, tag `v0.2.0`; CI verde.
 **Nicho inicial:** barberías y estéticas establecidas, de 4 a 8 estaciones y con PC en recepción.
 
 ## Problema
@@ -19,7 +19,9 @@
 2. Cobro de servicios y productos con folio y ticket.
 3. Comisión automática por línea, reporte por periodo y liquidación.
 4. Caja con fondo, gastos, retiros y corte con diferencia.
-5. Licencia, respaldo verificado y `health.json` del núcleo.
+5. PIN de dueño (PBKDF2-SHA256) para cerrar caja y liquidar comisiones.
+6. Ticket térmico de 32 columnas con nombre del negocio configurable.
+7. Licencia, respaldo verificado y `health.json` del núcleo.
 
 ## Reglas
 
@@ -57,7 +59,9 @@ Antes de vender:
 
 ## Métricas del MVP
 
-- 10 pruebas de reglas en verde.
+- 15 pruebas de reglas en verde.
 - Venta de $400 con comisión de $106 verificada en vivo.
 - Corte de $850 esperado y contado con diferencia $0.
+- PIN configurado; corte sin PIN rechazado y con PIN aceptado.
+- Ticket generado con folio, líneas y total; impresión desde el navegador.
 - `health.json` y `estilo.json` publicados para el panel.

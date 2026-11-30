@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30 - Estilo Maestro 0.2.0
+
+- PIN de dueño con PBKDF2-SHA256 para cerrar caja y liquidar comisiones.
+- Ticket térmico de 32 columnas con nombre del negocio e impresión desde el navegador.
+- Lista de ventas del día con reimpresión; 15 pruebas.
+- Kit de validación de campo con guion, hoja de preventa y registro de visitas.
+
+
 ## 2026-11-30 - Estilo Maestro 0.1.0
 
 - Cuarto producto: barberías y estéticas con agenda, cobro, comisiones y caja.
