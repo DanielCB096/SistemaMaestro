@@ -1,6 +1,6 @@
 # Taller & Servicio Express — producto propuesto
 
-**Estado:** MVP 0.2.0 implementado y **pausado el 2026-11-30** para priorizar otro frente. Listo para retomar con el piloto de 3 talleres.  
+**Estado:** MVP 0.3.0 con licencia compartida, **pausado el 2026-11-30** para priorizar otro frente. Listo para retomar con el piloto de 3 talleres.  
 **Repo:** <https://github.com/DanielCB096/Taller-Servicio-Express> (tag `v0.1.0`).  
 **Decisión:** [ADR-018](../07-decisiones/ADR-018-taller-servicio-express.md).  
 **Plan de validación:** [taller-plan-validacion.md](../01-plan/taller-plan-validacion.md).  

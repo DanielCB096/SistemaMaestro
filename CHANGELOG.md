@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-30 - Licencias del núcleo integradas en Taller 0.3.0
+
+- Taller usa `SistemaMaestro.Core` como submódulo: prueba de 30 días, licencia `.sml`, aviso de soporte y licencia inválida sin bloquear.
+- 34 pruebas en Taller y CI con submódulos; POSale/Centro Fit siguen con su licencia actual.
+
+
 ## 2026-11-30 - Núcleo delgado: licencias compartidas
 
 - Primer repositorio del núcleo (`sistema-maestro-core`) con licencias offline firmadas, compatibilidad con POSale y CLI de emisión.
