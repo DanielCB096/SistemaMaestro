@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30 - Los tres productos publican health.json
+
+- POSale escribe `health.json` al arrancar con licencia y último respaldo; 552 pruebas.
+- Centro Fit escribe `health.json` al arrancar y expone `/api/health/report`; 181 pruebas.
+- Taller ya lo publica desde 0.4.0; el núcleo 0.3.0 es el contrato común.
+- Siguiente: panel del dueño de solo lectura con los tres reportes.
+
+
 ## 2026-11-30 - Taller 0.4.0 publica su salud
 
 - Taller escribe `health.json` al arrancar, respaldar e importar licencia; `GET /api/health/report`.

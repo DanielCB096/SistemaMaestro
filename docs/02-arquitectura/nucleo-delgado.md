@@ -1,7 +1,7 @@
 # Núcleo delgado de SistemaMaestro
 
 **Fecha:** 2026-11-30
-**Estado:** licencias integradas en los tres productos; manifiesto en POSale; reporte de salud integrado en Taller (0.4.0).
+**Estado:** licencias y reporte de salud integrados en los tres productos; manifiesto en POSale y disponible para los demás.
 **Repo:** <https://github.com/DanielCB096/sistema-maestro-core> (tag `v0.1.0`).
 **Decisión:** [ADR-021](../07-decisiones/ADR-021-nucleo-licencias.md).
 
