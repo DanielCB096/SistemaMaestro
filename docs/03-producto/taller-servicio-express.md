@@ -1,6 +1,7 @@
 # Taller & Servicio Express — producto propuesto
 
-**Estado:** aprobado para validación; **pausado** el 2026-11-28; se retoma después de gym-dotnet. MVP completo pendiente de 3 pilotos con pago parcial.  
+**Estado:** MVP 0.1.0 implementado el 2026-11-30; la pausa del 2026-11-28 quedó superada por instrucción del dueño. Falta el piloto con 3 talleres.  
+**Repo:** <https://github.com/DanielCB096/Taller-Servicio-Express> (tag `v0.1.0`).  
 **Decisión:** [ADR-018](../07-decisiones/ADR-018-taller-servicio-express.md).  
 **Plan de validación:** [taller-plan-validacion.md](../01-plan/taller-plan-validacion.md).  
 **Base:** POSale (SQLite, caja, tickets, roles, MSI, respaldos).
@@ -35,6 +36,19 @@ talleres mecánicos ni línea blanca: piden campos distintos y disparan el sopor
    Meta ni bots.
 5. **Historial por cliente/equipo + respaldo automático:** reparaciones previas,
    garantías y copia de seguridad al cerrar turno.
+
+## Implementado en 0.1.0
+
+- Backend ASP.NET Core + SQLite con órdenes, clientes, pagos y eventos.
+- Tablero de estados, anticipos, abonos, liquidación y corte diario.
+- Ticket HTML de 80 mm y aviso por WhatsApp con `wa.me`.
+- Búsqueda por folio/cliente/teléfono/equipo.
+- Respaldo con `BackupDatabase` y verificación de integridad.
+- Interfaz React con tablero, órdenes, clientes, corte y ajustes.
+- 17 pruebas de backend y CI.
+
+Pendiente: instalador MSI, licencia, login/roles, retención de respaldos y
+prueba en un taller real.
 
 ## Reutilización
 
@@ -110,6 +124,10 @@ haya al menos 3 productos con clientes de pago.
 
 ## Siguiente paso
 
-No programar todavía. Ejecutar las entrevistas y conseguir 3 pilotos con pago
-parcial. Si se cumple, crear el repositorio `taller` con el mismo patrón de
-POSale y el MVP de cinco funciones.
+El MVP ya existe. Ahora:
+
+1. Instalarlo en un taller de celulares/electrónica y operar 14 días.
+2. Conseguir 3 pilotos con pago parcial.
+3. Medir captura de órdenes, anticipos, avisos y saldo cero.
+4. No agregar funciones hasta tener esos datos.
+5. Si el piloto funciona, construir instalador MSI, licencia y roles.

@@ -1,12 +1,14 @@
 # ADR-018 — Siguiente producto: Taller & Servicio Express
 
 - **Fecha:** 2026-11-27
-- **Estado:** Aceptado para validación (2026-11-28); **pausado** el 2026-11-28; se retoma después de gym-dotnet. MVP completo pendiente de 3 pilotos con pago parcial.
+- **Estado:** Aprobado para validación (2026-11-28); reanudado por instrucción del dueño el 2026-11-30. MVP 0.1.0 implementado; pendiente piloto con 3 talleres.
 - **Hito:** Catálogo de productos SistemaMaestro
 
 ## Aprobación
 
 El dueño aprobó continuar con Taller & Servicio Express el 2026-11-28. La aprobación cubre **entrevistas, demo y pilotos con pago parcial**, no el MVP completo. El código del producto comienza solo después de cerrar 3 pilotos con pago, según esta ADR y el [plan de validación](../01-plan/taller-plan-validacion.md).
+
+El 2026-11-30 el dueño pidió construir el MVP antes de las entrevistas; se implementó la versión 0.1.0 en el repositorio del producto. La validación con talleres sigue siendo el requisito para invertir en instalador, licencia y roles.
 
 ## Contexto
 

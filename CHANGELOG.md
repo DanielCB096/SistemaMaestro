@@ -32,6 +32,12 @@
 - Se documentan las PR #38 y #39 como abiertas y atrasadas respecto a `main`.
 - Revisión de GitHub: `tienda/main` en `c76d07a`, CI en verde; `SistemaMaestro/main` en `e382857`.
 
+## 2026-11-30 — Taller & Servicio Express 0.1.0
+
+- MVP implementado en <https://github.com/DanielCB096/Taller-Servicio-Express>: órdenes, estados, anticipos, liquidación, ticket y WhatsApp.
+- Backend .NET 10 + SQLite con respaldo verificado; frontend React; 17 pruebas y CI.
+- Siguiente paso: piloto de 14 días con 3 talleres, sin agregar funciones.
+
 ## 2026-11-27 — Siguiente producto: Taller & Servicio Express
 
 - Tres IAs debatieron dos rondas y coincidieron en un vertical de órdenes de reparación para celulares/electrónica, con Maestro Central solo como pieza interna.
