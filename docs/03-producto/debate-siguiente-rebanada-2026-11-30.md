@@ -3,7 +3,7 @@
 - **Fecha:** 2026-11-30
 - **Modelos:** ChatGPT (producto y monetización), Claude (arquitectura y esfuerzo), Gemini (operación y UX)
 - **Método:** dos rondas; propuestas independientes y crítica cruzada con resúmenes neutrales.
-- **Estado:** propuesta para aprobar; no cambia código todavía.
+- **Estado:** aprobada como siguiente rebanada; ver [pendiente](../09-pendientes/confianza-operativa.md). Aún no cambia código.
 
 ## Pregunta
 
