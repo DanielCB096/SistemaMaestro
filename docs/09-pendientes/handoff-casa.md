@@ -12,8 +12,10 @@
 | `estilo-maestro` | **0.6.0**, tag `v0.6.0`, congelado hasta 2 preventas |
 | `sistema-maestro-core` | **0.4.0**, tag `v0.4.0` |
 | `SistemaMaestro` (docs) | Este handoff y la iniciativa 2027 |
+| `tienda` | **Release draft** `v1.0.0-piloto` con el ZIP de POSale (no público) |
 
-El paquete de POSale **no se sube** al repo: se regenera con el script en casa.
+El ZIP no se versiona en el repo: está adjunto al **release draft** de `tienda`.
+Solo lo ven las cuentas con acceso al repositorio; no aparece al público.
 
 ## 1. Centro Fit: respaldo SQL Server (prioridad)
 
@@ -29,7 +31,14 @@ Evidencia: restauración con datos que cuadran y `panel` mostrando “Restauraci
 
 ## 2. POSale: instalación limpia
 
-En la PC de casa, con Windows limpio:
+El paquete ya está generado y subido como draft:
+
+- Release: `tienda` → `v1.0.0-piloto`
+- Asset: `POSale-1.0.0-win-x64.zip` (112.7 MB)
+- SHA-256: `2E1A0DCAF52520E98ED5C13D21A58C0C7D0CE6214334AE958463B8DEF3C0482E`
+- En GitHub: **Releases → Drafts** (solo con acceso; no es público)
+
+También se puede regenerar:
 
 ```powershell
 cd C:\opentelemety\SistemaMaestro

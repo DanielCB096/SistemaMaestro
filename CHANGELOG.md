@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30 - POSale 1.0.0 piloto en draft
+
+- Paquete POSale 1.0.0 win-x64 generado (112.7 MB) y adjunto como release draft `v1.0.0-piloto`.
+- No es público; solo accesible con permisos del repositorio `tienda`.
+- SHA-256 documentado en el handoff para casa.
+- Prueba en Windows limpio queda pendiente en casa.
+
+
 ## 2026-11-30 - Panel 0.3.0 y handoff
 
 - Panel 0.3.0: paquete de soporte ZIP con salud saneada, diagnóstico y equipo.

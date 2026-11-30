@@ -12,7 +12,7 @@
 | 1 | Respaldo diario de SQL Server en Centro Fit, retención 7 días, copia a USB | Restauración real con datos que cuadran |
 | 2 | Estado del respaldo en `health.json` y panel | “Último respaldo OK” visible |
 | 3 | ZIP de soporte desde el panel — **hecho 0.3.0** | ZIP saneado con salud, diagnóstico y equipo |
-| 4 | Instalación limpia de POSale desde USB — **paquete preparado**; prueba en casa | Windows 10/11 sin SDK, sin pasos improvisados |
+| 4 | Instalación limpia de POSale desde USB — **paquete en draft de GitHub**; prueba en casa | Windows 10/11 sin SDK, sin pasos improvisados |
 | 5 | Hoja de piloto POSale de 30 días | Un piloto con fecha y responsable |
 
 ## Plan de 30 días
