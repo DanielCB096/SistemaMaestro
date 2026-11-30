@@ -1,10 +1,11 @@
 # Estilo Maestro
 
 **Tipo:** cuarto producto de la suite.
-**Estado:** MVP 0.2.0 implementado el 2026-11-30; pendiente validación de campo y piloto.
+**Estado:** MVP 0.3.1 implementado e instalado el 2026-11-30; pendiente validación de campo y piloto.
 **Repositorio:** <https://github.com/DanielCB096/estilo-maestro>
-**Commit del MVP:** `a353f37`, tag `v0.2.0`; CI verde.
+**Commit del MVP:** `cd6b717`, tag `v0.3.1`; CI verde.
 **Distribución:** sin release público ni MSI; paquete de piloto por USB ([debate](debate-release-2026-11-30.md)).
+**Instalación de prueba:** `C:\EstiloMaestro`, datos en `%LocalAppData%\EstiloMaestro`.
 **Nicho inicial:** barberías y estéticas establecidas, de 4 a 8 estaciones y con PC en recepción.
 
 ## Problema
@@ -16,13 +17,14 @@
 
 ## Alcance del MVP
 
-1. Agenda del día por empleado, con cliente y servicio.
-2. Cobro de servicios y productos con folio y ticket.
-3. Comisión automática por línea, reporte por periodo y liquidación.
-4. Caja con fondo, gastos, retiros y corte con diferencia.
-5. PIN de dueño (PBKDF2-SHA256) para cerrar caja y liquidar comisiones.
-6. Ticket térmico de 32 columnas con nombre del negocio configurable.
-7. Licencia, respaldo verificado y `health.json` del núcleo.
+1. Configuración inicial: negocio, dueño y PIN; catálogo de ejemplo opcional.
+2. Agenda del día por empleado, con cliente y servicio.
+3. Cobro de servicios y productos con folio y ticket.
+4. Comisión automática por línea, reporte por periodo y liquidación.
+5. Caja con fondo, gastos, retiros y corte con diferencia.
+6. PIN de dueño (PBKDF2-SHA256) para cerrar caja y liquidar comisiones.
+7. Ticket térmico de 32 columnas con nombre del negocio configurable.
+8. Licencia, respaldo verificado y `health.json` del núcleo.
 
 ## Reglas
 
@@ -60,9 +62,11 @@ Antes de vender:
 
 ## Métricas del MVP
 
-- 15 pruebas de reglas en verde.
+- 18 pruebas de reglas en verde.
 - Venta de $400 con comisión de $106 verificada en vivo.
 - Corte de $850 esperado y contado con diferencia $0.
 - PIN configurado; corte sin PIN rechazado y con PIN aceptado.
 - Ticket generado con folio, líneas y total; impresión desde el navegador.
 - `health.json` y `estilo.json` publicados para el panel.
+- Instalación limpia: guía para agregar el primer servicio y estados vacíos.
+- Panel del dueño: Estilo Maestro en verde con versión 0.3.1 y respaldo verificado.

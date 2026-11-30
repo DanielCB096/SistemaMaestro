@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-30 - Estilo Maestro 0.3.1 instalado
+
+- Configuración inicial guiada: negocio, dueño, PIN y catálogo de ejemplo opcional.
+- Instalación limpia sin datos de muestra; guía para el primer servicio y estados vacíos.
+- El servicio abre el navegador, evita segunda instancia y avisa si el puerto está ocupado.
+- Instalado en `C:\EstiloMaestro`; panel en verde con versión 0.3.1 y respaldo verificado.
+- 18 pruebas; tag `v0.3.1`.
+
+
 ## 2026-11-30 - Sin release público de Estilo Maestro
 
 - ChatGPT, Claude y Gemini: 0 de 3 aprueba MSI; 2 de 3 rechaza release público ahora.
