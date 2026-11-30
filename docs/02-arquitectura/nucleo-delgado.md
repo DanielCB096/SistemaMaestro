@@ -20,7 +20,7 @@ es estable y no arrastra la base de datos ni la UI de un producto.
 | 1. Licencias | Formato firmado, verificación, prueba, avisos | **En implementación** |
 | 2. Manifiesto de versión | Versión, esquema, hash, firma y rollback | Después |
 | 3. Contrato de respaldo/salud | `health.json`, resumen de licencia y respaldo | **Implementado 0.3.0** |
-| 4. Panel del dueño | App Windows que lee `health.json` | Reglas y publicación **0.4.0**; app pendiente |
+| 4. Panel del dueño | App Windows que lee `health.json` | **Implementado** (WPF 0.1.0) |
 
 ## Fuera de alcance
 

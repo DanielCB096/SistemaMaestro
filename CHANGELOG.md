@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30 - Panel del dueño 0.1.0
+
+- App WPF de solo lectura: semáforo global, tarjetas, avisos y copiar diagnóstico.
+- Lee `%ProgramData%\SistemaMaestro\health\` o una carpeta elegida; `instances.json` para rutas propias.
+- 8 pruebas; verificado en vivo con el reporte real de Taller y con ejemplos.
+- Repo nuevo `panel-dueno`, tag `v0.1.0`; pendiente MSI, icono, firma y piloto.
+
+
 ## 2026-11-30 - Publicación para el panel del dueño
 
 - Núcleo 0.4.0: `HealthPanelRules` (verde/ámbar/rojo/gris) y `HealthPublisher`; 41 pruebas.

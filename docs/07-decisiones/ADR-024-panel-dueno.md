@@ -1,7 +1,8 @@
 # ADR-024 — Panel del dueño: app Windows de solo lectura
 
 - **Fecha:** 2026-11-30
-- **Estado:** Aceptado; publicación en ProgramData y reglas del semáforo implementadas (2026-11-30); app pendiente
+- **Estado:** Implementado en WPF 0.1.0 (2026-11-30); pendiente MSI y piloto
+- **Repositorio:** <https://github.com/DanielCB096/panel-dueno>
 - **Producto:** [Panel del dueño](../03-producto/panel-dueno.md)
 - **Relacionado:** [ADR-023](ADR-023-reporte-salud.md)
 

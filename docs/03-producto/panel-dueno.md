@@ -1,7 +1,8 @@
 # Panel del dueño — diseño
 
 **Fecha:** 2026-11-30
-**Estado:** diseño aprobado; publicación y reglas implementadas; app pendiente.
+**Estado:** implementado en WPF 0.1.0 (2026-11-30); pendiente MSI, icono, firma y piloto.
+**Repositorio:** <https://github.com/DanielCB096/panel-dueno>
 **Decisión:** [ADR-024](../07-decisiones/ADR-024-panel-dueno.md).
 
 ## Problema
@@ -101,9 +102,17 @@ Si solo lo abren cuando soporte se lo pide, no se invierte en la versión LAN.
 
 1. **Publicar health.json en la carpeta común** desde los tres productos (o registrar ruta). — **Hecho**
 2. **Reglas del panel en el núcleo**: `HealthPanelRules` con pruebas de semáforo y antigüedad. — **Hecho (0.4.0)**
-3. **App Windows** de solo lectura con descubrimiento y tarjetas.
-4. **Instalador MSI** y guía de instalación.
+3. **App Windows** de solo lectura con descubrimiento y tarjetas. — **Hecho (WPF 0.1.0)**
+4. **Instalador MSI** y guía de instalación. — Guía lista; MSI pendiente.
 5. **Piloto con 3 dueños**; decidir LAN después.
+
+## Implementación 0.1.0
+
+- Repo `panel-dueno`: WPF sobre `net10.0-windows`, lógica en `PanelDueno.Logic` y 8 pruebas.
+- Lee `%ProgramData%\SistemaMaestro\health\` o una carpeta elegida; `instances.json` para rutas propias.
+- Semáforo global, tarjetas, avisos, “qué hacer” y copiar diagnóstico sin datos sensibles.
+- Verificado en vivo con el reporte real de Taller y con tres reportes de ejemplo.
+- Pendiente: MSI, icono, firma de código y piloto.
 
 ## Riesgos
 
