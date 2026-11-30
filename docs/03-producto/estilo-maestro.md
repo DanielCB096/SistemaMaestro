@@ -1,9 +1,9 @@
 # Estilo Maestro
 
 **Tipo:** cuarto producto de la suite.
-**Estado:** MVP 0.5.0 implementado e instalado el 2026-11-30; pendiente validación de campo y piloto.
+**Estado:** MVP 0.6.0 implementado e instalado el 2026-11-30; pendiente validación de campo y piloto.
 **Repositorio:** <https://github.com/DanielCB096/estilo-maestro>
-**Commit del MVP:** `5550d77`, tag `v0.5.0`; CI verde.
+**Commit del MVP:** `8f186d8`, tag `v0.6.0`; CI verde.
 **Distribución:** sin release público ni MSI; paquete de piloto por USB ([debate](debate-release-2026-11-30.md)).
 **Instalación de prueba:** `C:\EstiloMaestro`, datos en `%LocalAppData%\EstiloMaestro`.
 **Nicho inicial:** barberías y estéticas establecidas, de 4 a 8 estaciones y con PC en recepción.
@@ -20,15 +20,17 @@
 1. Configuración inicial: negocio, dueño y PIN; catálogo de ejemplo opcional.
 2. Agenda del día por empleado, con cliente y servicio, sin empalmes y con cancelación motivada.
 3. Clientes con teléfono, notas, visitas, total e historial de ventas.
-4. Cobro de servicios y productos con folio y ticket.
+4. Cobro de servicios y productos con folio, descuento, propina y ticket.
 5. Comisión automática por línea, reporte por periodo y liquidación.
 6. Caja con fondo, gastos, retiros y corte con diferencia.
 7. Reposición de stock con motivo y aviso de stock bajo.
 8. Reportes por rango con desglose por empleado, servicio y día; CSV.
 9. PIN de dueño (PBKDF2-SHA256) para cerrar caja y liquidar comisiones.
 10. Ticket térmico de 32 columnas con nombre del negocio configurable.
-11. Respaldo automático diario y respaldo manual verificado.
-12. Licencia y `health.json` del núcleo.
+11. Recordatorio del próximo turno y avisos opcionales del navegador.
+12. Código de recuperación de PIN de 8 dígitos.
+13. Respaldo automático diario y respaldo manual verificado.
+14. Licencia y `health.json` del núcleo.
 
 ## Reglas
 
@@ -66,18 +68,22 @@ Antes de vender:
 
 ## Métricas del MVP
 
-- 30 pruebas de reglas en verde.
+- 35 pruebas de reglas en verde.
 - Venta de $400 con comisión de $106 verificada en vivo.
 - Corte de $850 esperado y contado con diferencia $0.
 - PIN configurado; corte sin PIN rechazado y con PIN aceptado.
 - Ticket generado con folio, líneas y total; impresión desde el navegador.
 - `health.json` y `estilo.json` publicados para el panel.
 - Instalación limpia: guía para agregar el primer servicio y estados vacíos.
-- Migración de 0.4.0 a 0.5.0 con datos existentes: ventas, clientes y caja intactas.
+- Migración de 0.5.0 a 0.6.0 con datos existentes: ventas, clientes y caja intactas.
+- Venta con descuento de $30 y propina de $20: total $140, comisión $48.
+- Ticket con subtotal, descuento, propina y total.
+- Recordatorio del próximo turno en la agenda.
+- Código de recuperación mostrado una vez; PIN restablecido con él.
 - Respaldo diario: se crea uno al abrir y no se duplica en el mismo día.
 - Empalme rechazado: 17:30 contra un turno de 17:00; 20:00 permitido.
 - Cancelación con motivo y responsable; el horario queda libre.
 - Cliente Carlos Ramírez con historial de venta y cita ligada.
 - Reposición de Peine de madera de 2 a 5 y aviso de stock bajo.
 - Reporte del día con ventas, comisiones, empleado, servicio y CSV.
-- Panel del dueño: Estilo Maestro en verde con versión 0.5.0 y respaldo verificado.
+- Panel del dueño: Estilo Maestro en verde con versión 0.6.0 y respaldo verificado.

@@ -1,8 +1,8 @@
 # Estilo Maestro — mejoras después de la instalación
 
 - **Fecha:** 2026-11-30
-- **Versión probada:** 0.5.0 instalada en `C:\EstiloMaestro`
-- **Actualizado:** 2026-11-30; clientes, reposición, reportes, respaldo diario, empalmes y cancelación implementados
+- **Versión probada:** 0.6.0 instalada en `C:\EstiloMaestro`
+- **Actualizado:** 2026-11-30; flujo diario completo, descuentos, propinas, recordatorios y recuperación de PIN
 - **Origen:** recorrido completo de instalación limpia, demo y panel del dueño
 
 ## Lo que la instalación reveló y ya se corrigió
@@ -38,41 +38,50 @@
 | **Cancelar con motivo y responsable** | Turno cancelado visible en agenda y horario liberado |
 | **Migración con datos existentes** | 0.4.0 → 0.5.0 conservó ventas, clientes y caja |
 
+## Completado en 0.6.0
+
+| Mejora | Evidencia |
+|---|---|
+| **Descuento y propina** | Venta de $150 con $30 de descuento y $20 de propina: total $140, comisión $48 |
+| **Recordatorio del próximo turno** | Banner en agenda con cliente, servicio y hora |
+| **Recuperación de PIN** | Código de 8 dígitos mostrado una vez; PIN restablecido y validado |
+| **Migración con datos existentes** | 0.5.0 → 0.6.0 conservó ventas, clientes y caja |
+
 ## Pendientes priorizados
 
-### P1 — Para poder operar una semana real
+### P1 — Antes de vender
 
 | # | Mejora | Por qué | Esfuerzo | Criterio |
 |---|---|---|---|---|
-| 1 | **Recordatorio local de turnos** | Reduce ausencias sin depender de WhatsApp | M | Aviso en la agenda del día y del siguiente |
-| 2 | **Propinas y descuentos** por venta | Común en barbería; hoy no existen | M | Propina y descuento quedan en la venta y el corte |
+| 1 | **Validación de campo** | 4 preventas deciden si el producto se queda | S | 15 visitas y 4 anticipos de $500 |
 
 ### P2 — Calidad de operación
 
 | # | Mejora | Por qué | Esfuerzo |
 |---|---|---|---|
-| 3 | **Recuperación de PIN** con procedimiento de soporte | Si se olvida, hoy no hay salida desde la app | S |
-| 4 | **Historial de ventas** de varios días con reimpresión | Solo se ve el día actual | S |
-| 5 | **Multi-estación** en la misma PC o tablet | Varias recepcionistas o cajas | L |
+| 2 | **Historial de ventas** de varios días con reimpresión | Solo se ve el día actual | S |
+| 3 | **Multi-estación** en la misma PC o tablet | Varias recepcionistas o cajas | L |
+| 4 | **Descuento con PIN** | Evitar descuentos sin autorización | S |
 
 ### P3 — Distribución y soporte
 
 | # | Mejora | Por qué | Esfuerzo |
 |---|---|---|---|
-| 6 | **Icono del ejecutable** y acceso directo | La app se ve genérica | S |
-| 7 | **Bandeja del sistema** o servicio Windows | Cerrar la consola apaga el sistema | M |
-| 8 | **Inno Setup** con accesos directos | El piloto va por USB; después hará falta instalador | M |
-| 9 | **Prueba con impresora térmica física** de 58 mm | El ticket está probado en pantalla, no en papel | S |
-| 10 | **Firma de código** | Solo cuando las ventas la justifiquen | L |
+| 5 | **Icono del ejecutable** y acceso directo | La app se ve genérica | S |
+| 6 | **Bandeja del sistema** o servicio Windows | Cerrar la consola apaga el sistema | M |
+| 7 | **Inno Setup** con accesos directos | El piloto va por USB; después hará falta instalador | M |
+| 8 | **Prueba con impresora térmica física** de 58 mm | El ticket está probado en pantalla, no en papel | S |
+| 9 | **Firma de código** | Solo cuando las ventas la justifiquen | L |
 
 ## Recomendación
 
-El producto ya cubre el flujo diario completo. El siguiente bloque debería ser
-**propinas/descuentos + recordatorio local + PIN recuperable**, y en paralelo
-salir a la validación de campo con 15 visitas y 4 preventas.
+El flujo diario y los controles de dueño ya están completos. Lo que sigue no es
+más producto: es **validación de campo**. Llevar el paquete 0.6.0 a 15 barberías,
+conseguir 4 anticipos de $500 y anotar fricciones reales.
 
-La validación sigue siendo la puerta para el release público, no una función
-más. Sin preventas, no se justifica Inno Setup ni firma de código.
+Si la validación avanza, el siguiente bloque técnico es **historial de ventas de
+varios días + descuento con PIN**, y después multi-estación. Sin preventas no se
+justifica Inno Setup ni firma de código.
 
 ## Lo que no se debe hacer todavía
 

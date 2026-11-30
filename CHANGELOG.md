@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-30 - Estilo Maestro 0.6.0
+
+- Descuento y propina por venta; comisión sobre el neto y ticket detallado.
+- Recordatorio del próximo turno y avisos opcionales del navegador.
+- Código de recuperación de PIN de 8 dígitos; se muestra una sola vez.
+- Esquema v5; 35 pruebas; migración verificada desde 0.5.0.
+- Tag `v0.6.0`.
+
+
 ## 2026-11-30 - Estilo Maestro 0.5.0
 
 - Respaldo automático diario al abrir; no duplica el del mismo día.
