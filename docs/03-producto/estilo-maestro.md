@@ -4,6 +4,7 @@
 **Estado:** MVP 0.2.0 implementado el 2026-11-30; pendiente validación de campo y piloto.
 **Repositorio:** <https://github.com/DanielCB096/estilo-maestro>
 **Commit del MVP:** `a353f37`, tag `v0.2.0`; CI verde.
+**Distribución:** sin release público ni MSI; paquete de piloto por USB ([debate](debate-release-2026-11-30.md)).
 **Nicho inicial:** barberías y estéticas establecidas, de 4 a 8 estaciones y con PC en recepción.
 
 ## Problema

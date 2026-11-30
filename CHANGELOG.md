@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-30 - Sin release público de Estilo Maestro
+
+- ChatGPT, Claude y Gemini: 0 de 3 aprueba MSI; 2 de 3 rechaza release público ahora.
+- Se arma paquete de piloto por USB con exe, guía, registro y SHA-256.
+- El release público espera 15 visitas, 4 preventas e instalación en 2 equipos limpios.
+
+
 ## 2026-11-30 - Estilo Maestro 0.2.0
 
 - PIN de dueño con PBKDF2-SHA256 para cerrar caja y liquidar comisiones.
