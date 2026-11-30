@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30 - Debate de la siguiente rebanada
+
+- ChatGPT, Claude y Gemini, dos rondas: gana "confianza operativa".
+- Respaldo verificado de Centro Fit, restauración real y paquete de soporte en un clic.
+- Actualizador firmado unificado se pospone; panel sigue de solo lectura.
+- Hallazgo: "Verificado" por hash no es "restaurable"; se debe rotular distinto.
+
+
 ## 2026-11-30 - Panel del dueño 0.1.0
 
 - App WPF de solo lectura: semáforo global, tarjetas, avisos y copiar diagnóstico.
