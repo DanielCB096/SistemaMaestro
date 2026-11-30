@@ -403,6 +403,33 @@ del hardening.
 
 Commit: `1819247`.
 
+### Tarea de mayor alcance — Nivel 2 (2026-11-30)
+
+Objetivo: medir autonomía real con una tarea de integración sobre un proyecto
+existente, no con un bug de una línea.
+
+- El agente `developer` implementó el **nivel 2** en **1 intento**, **246.3 s**.
+- **0 intervenciones humanas sobre el código** y **0 cambios fuera de alcance**
+  (solo `GameBootstrap.cs` y `PatrolHazard.cs`; escenas, pruebas, settings y
+  paquetes intactos).
+- Entregó: catálogo de niveles, `LoadLevel`, `RespawnPlayer`, transición con N,
+  HUD `Nivel 2 - Cristales: X / 7`, victoria final y un peligro móvil con
+  `Rigidbody` kinematic y respawn sin perder cristales.
+- Nivel 1 quedó intacto: 5 cristales, HUD y victoria originales.
+- Pruebas: **9 Edit Mode + 9 Play Mode** (5 nuevas del nivel 2 escritas por el
+  humano), todas en verde. Build Windows x64 con 0 errores y 0 warnings.
+- Verificación visual: `Nivel 2 - Cristales: 0 / 7`, obstáculos nuevos y peligro
+  naranja en movimiento.
+
+Fallos encontrados durante la tarea (no del agente):
+
+1. Mi prueba del peligro teletransportaba al jugador una unidad de más; se
+   corrigió la prueba.
+2. El ciclo marcaba ERROR cuando una prueba Play Mode fallaba porque el stderr
+   nativo contaminaba el JSON; ahora filtra la línea JSON y reporta FAIL.
+
+Commit: `5cd9de7`.
+
 ### Pendiente del piloto
 
 - Añadir una pantalla de reinicio explícita y condición de derrota (opcional).
