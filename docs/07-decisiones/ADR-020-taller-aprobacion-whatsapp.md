@@ -1,7 +1,7 @@
 # ADR-020 — Aprobación de cotización por WhatsApp en Taller
 
 - **Fecha:** 2026-11-30
-- **Estado:** Propuesto; pendiente de aprobación para implementar
+- **Estado:** Implementado en Taller 0.2.0 (2026-11-30); pendiente validar con talleres
 - **Producto:** [Taller & Servicio Express](../03-producto/taller-servicio-express.md)
 - **Diseño completo:** <https://github.com/DanielCB096/Taller-Servicio-Express/blob/main/docs/whatsapp-aprobacion.md>
 

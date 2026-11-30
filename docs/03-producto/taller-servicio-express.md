@@ -1,6 +1,6 @@
 # Taller & Servicio Express — producto propuesto
 
-**Estado:** MVP 0.1.0 implementado el 2026-11-30; la pausa del 2026-11-28 quedó superada por instrucción del dueño. Falta el piloto con 3 talleres.  
+**Estado:** MVP 0.2.0 implementado el 2026-11-30 (aprobación de cotización incluida); la pausa del 2026-11-28 quedó superada por instrucción del dueño. Falta el piloto con 3 talleres.  
 **Repo:** <https://github.com/DanielCB096/Taller-Servicio-Express> (tag `v0.1.0`).  
 **Decisión:** [ADR-018](../07-decisiones/ADR-018-taller-servicio-express.md).  
 **Plan de validación:** [taller-plan-validacion.md](../01-plan/taller-plan-validacion.md).  
@@ -122,12 +122,11 @@ haya al menos 3 productos con clientes de pago.
 6. ¿Qué hace hoy cuando no encuentra una nota?
 7. ¿Pagaría por esto? ¿Cuánto y con qué frecuencia?
 
-## Siguiente mejora propuesta: aprobación por WhatsApp
+## Aprobación de cotización implementada (0.2.0)
 
 Si el diagnóstico eleva el costo, la orden se bloquea en `esperando_aprobacion`
 hasta que el cliente apruebe o rechace. Si rechaza, se cobra solo la cuota de
-diagnóstico y se devuelve el excedente del anticipo. Diseño y máquina de estados:
-[ADR-020](../07-decisiones/ADR-020-taller-aprobacion-whatsapp.md).
+diagnóstico y se devuelve el excedente del anticipo. Diseño: [ADR-020](../07-decisiones/ADR-020-taller-aprobacion-whatsapp.md). 27 pruebas verdes.
 
 ## Siguiente paso
 

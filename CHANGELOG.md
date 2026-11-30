@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-30 - Taller 0.2.0: aprobación de cotización implementada
+
+- Estados `esperando_aprobacion` y `rechazado`, versiones de cotización y registro de decisión.
+- Cuota de diagnóstico impresa en recepción; rechazo con devolución del anticipo excedente.
+- Migración v2, 27 pruebas y UI de aprobación; pendiente piloto real.
+
+
 ## 2026-11-30 - Taller: aprobación de cotización por WhatsApp
 
 - Tres IAs coincidieron en construir ahora el núcleo de recotización: estados `esperando_aprobacion` y `rechazado`, cuota de diagnóstico y devolución del anticipo excedente.
