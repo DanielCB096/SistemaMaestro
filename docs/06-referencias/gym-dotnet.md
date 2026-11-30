@@ -44,6 +44,7 @@ Fuente de reglas y patrones (identidad, MFA, backups, operación, componentes UI
 - **MFA del owner:** **activo y verificado** el 2026-11-29 10:23: login con el código de la app, 10 códigos nuevos intactos y secreto **Base32**. Los códigos anteriores quedaron inválidos. La corrección se validó en staging y se desplegó en 1.7.14.
 - **Humo de producción:** **aprobado** el 2026-11-29 con un socio temporal: alta con plan, pago/renovación ($500), acceso manual y línea de tiempo de D; datos eliminados y conteos de vuelta en 0. Evidencia: [`pruebas-produccion-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-produccion-2026-11-29.md).
 - **Simulación de día real (2026-11-29):** 9 socios, pagos cash/card/transfer, accesos, congelamiento, cancelación y caja ($7,300 esperado vs $7,295 contado). Hallazgos **corregidos en 1.7.16**: acceso manual validado, UI de congelar/reanudar y permisos granulares de reportes. Datos eliminados. Evidencia: [`pruebas-produccion-dia-simulado-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-produccion-dia-simulado-2026-11-29.md).
+- **Pendiente menor:** al cerrar caja con faltante, el sistema muestra la diferencia pero no pide confirmación adicional antes de cerrar. No bloquea operar; queda para una versión futura.
 - **Cobranza (C1):** rama `feat/collections-shadow` con cobranza en modo aviso y exportación; **pausada** y etiquetada `c1-shadow-pausado-2026-11-29`. Se reevalúa con 30 socios activos o 30 días.
 - **Siguiente:** operar y captar los primeros socios reales; reevaluar C1 con 30 socios activos o 30 días de operación.
 
@@ -58,6 +59,7 @@ Documentos de trabajo en el repo `gym-dotnet`:
 - [`docs/pruebas-staging-2026-11-29-hallazgos.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-staging-2026-11-29-hallazgos.md)
 - [`docs/despliegue-1.7.15-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.15-2026-11-29.md)
 - [`docs/despliegue-1.7.16-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.16-2026-11-29.md)
+- [`docs/operacion-primer-dia.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/operacion-primer-dia.md)
 - [`docs/release-1.7.13.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/release-1.7.13.md)
 - [`docs/handoff-casa.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/handoff-casa.md)
 - [`docs/pendientes.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pendientes.md)
