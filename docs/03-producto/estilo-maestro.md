@@ -1,10 +1,11 @@
 # Estilo Maestro
 
 **Tipo:** cuarto producto de la suite.
-**Estado:** MVP 0.6.0 implementado e instalado el 2026-11-30; pendiente validación de campo y piloto.
+**Estado:** congelado en 0.6.0 el 2026-11-30 hasta completar validación de campo (0 visitas, 0 preventas); pendiente validación de campo y piloto.
 **Repositorio:** <https://github.com/DanielCB096/estilo-maestro>
 **Commit del MVP:** `8f186d8`, tag `v0.6.0`; CI verde.
 **Distribución:** sin release público ni MSI; paquete de piloto por USB ([debate](debate-release-2026-11-30.md)).
+**Siguiente paso:** validación de campo ([decisión](debate-cierre-2026-11-30.md)); 2 preventas para reanudar código.
 **Instalación de prueba:** `C:\EstiloMaestro`, datos en `%LocalAppData%\EstiloMaestro`.
 **Nicho inicial:** barberías y estéticas establecidas, de 4 a 8 estaciones y con PC en recepción.
 

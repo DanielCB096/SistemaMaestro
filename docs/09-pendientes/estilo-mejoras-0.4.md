@@ -1,5 +1,8 @@
 # Estilo Maestro — mejoras después de la instalación
 
+> **Desarrollo congelado en 0.6.0.** No se implementa nada de esta lista hasta
+> tener **2 preventas cobradas**. La prioridad es la [bitácora de 5 visitas](estilo-bitacora-5-visitas.md).
+
 - **Fecha:** 2026-11-30
 - **Versión probada:** 0.6.0 instalada en `C:\EstiloMaestro`
 - **Actualizado:** 2026-11-30; flujo diario completo, descuentos, propinas, recordatorios y recuperación de PIN

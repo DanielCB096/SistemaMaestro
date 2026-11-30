@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30 - Estilo Maestro congelado en 0.6.0
+
+- ChatGPT, Claude y Gemini: detener el desarrollo y validar en campo.
+- No se implementan historial multi-día, descuento con PIN ni multi-estación.
+- Sin MSI ni release público; se usa el paquete 0.6.0 por USB.
+- Se reanuda código con 2 preventas de $500; bitácora de 5 visitas lista.
+
+
 ## 2026-11-30 - Estilo Maestro 0.6.0
 
 - Descuento y propina por venta; comisión sobre el neto y ticket detallado.
