@@ -1,7 +1,7 @@
 # ADR-022 — Manifiesto de versión firmado en el núcleo
 
 - **Fecha:** 2026-11-30
-- **Estado:** Implementado en `sistema-maestro-core` 0.2.0; sin integrar en productos
+- **Estado:** Implementado en `sistema-maestro-core` 0.2.3 e integrado en POSale (2026-11-30); disponible para Taller y Centro Fit
 - **Repositorio:** <https://github.com/DanielCB096/sistema-maestro-core>
 - **Relacionado:** [ADR-021](ADR-021-nucleo-licencias.md), [actualizaciones](../../04-operacion/actualizaciones.md)
 
