@@ -122,6 +122,13 @@ haya al menos 3 productos con clientes de pago.
 6. ¿Qué hace hoy cuando no encuentra una nota?
 7. ¿Pagaría por esto? ¿Cuánto y con qué frecuencia?
 
+## Siguiente mejora propuesta: aprobación por WhatsApp
+
+Si el diagnóstico eleva el costo, la orden se bloquea en `esperando_aprobacion`
+hasta que el cliente apruebe o rechace. Si rechaza, se cobra solo la cuota de
+diagnóstico y se devuelve el excedente del anticipo. Diseño y máquina de estados:
+[ADR-020](../07-decisiones/ADR-020-taller-aprobacion-whatsapp.md).
+
 ## Siguiente paso
 
 El MVP ya existe. Ahora:

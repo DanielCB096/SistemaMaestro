@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-30 - Taller: aprobación de cotización por WhatsApp
+
+- Tres IAs coincidieron en construir ahora el núcleo de recotización: estados `esperando_aprobacion` y `rechazado`, cuota de diagnóstico y devolución del anticipo excedente.
+- Sin API de WhatsApp: enlace `wa.me`, registro manual de envío y evidencia textual.
+- Diseño y plan en ADR-020; pendiente de aprobación para implementar.
+
+
 ## 2026-11-28 — Trabajo activo: gym-dotnet
 
 - Se prepara el kit completo del piloto POSale (checklist de campo, prospectos, acuerdo, one-pager, tracker y guion de arranque) para ejecutarlo cuando exista tienda.

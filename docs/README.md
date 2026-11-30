@@ -66,6 +66,7 @@
 - [ADR-016 — Licencia offline sin bloqueo](07-decisiones/ADR-016-licencia-offline.md)
 - [ADR-017 — Clara como producto independiente](07-decisiones/ADR-017-clara-independiente.md)
 - [ADR-018 - Taller & Servicio Express](07-decisiones/ADR-018-taller-servicio-express.md)
+- [ADR-020 - Aprobación de cotización por WhatsApp](07-decisiones/ADR-020-taller-aprobacion-whatsapp.md)
 - [Clara — finanzas personales del dueño](03-producto/clara-finanzas.md)
 - [Plantilla](07-decisiones/ADR-000-plantilla.md)
 
