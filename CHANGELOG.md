@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-30 - Debate del cuarto sistema
+
+- ChatGPT, Claude y Gemini, dos rondas: HVAC, estéticas y lavanderías.
+- Recomendación: barberías/estéticas establecidas (4-8 estaciones con PC); HVAC queda como segunda apuesta sin app de campo.
+- No integrar Odoo/ERPNext/Cal.com; escribir sobre el stack y validar con 4 preventas antes de codificar.
+
+
 ## 2026-11-30 - Debate de la siguiente rebanada
 
 - ChatGPT, Claude y Gemini, dos rondas: gana "confianza operativa".

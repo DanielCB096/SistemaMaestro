@@ -25,6 +25,7 @@
 - [Taller & Servicio Express](03-producto/taller-servicio-express.md)
 - [Panel del dueño](03-producto/panel-dueno.md)
 - [Debate: siguiente rebanada](03-producto/debate-siguiente-rebanada-2026-11-30.md)
+- [Debate: cuarto sistema](03-producto/debate-cuarto-sistema-2026-11-30.md)
 
 ## 04 — Operación
 
