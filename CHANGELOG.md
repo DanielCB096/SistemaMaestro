@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-30 - Taller 0.4.0 publica su salud
+
+- Taller escribe `health.json` al arrancar, respaldar e importar licencia; `GET /api/health/report`.
+- Reporte con producto, versión, esquema, licencia y último respaldo verificado.
+- 36 pruebas; núcleo 0.3.0; primer producto con el contrato de salud.
+
+
 ## 2026-11-30 - Reporte de salud 0.3.0
 
 - Contrato `health.json` con producto, versión, esquema, licencia, último respaldo y avisos.

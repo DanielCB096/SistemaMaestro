@@ -1,7 +1,7 @@
 # ADR-023 — Reporte de salud compartido
 
 - **Fecha:** 2026-11-30
-- **Estado:** Implementado en `sistema-maestro-core` 0.3.0; integración en productos pendiente
+- **Estado:** Implementado en el núcleo 0.3.0 e integrado en Taller 0.4.0; POSale y Centro Fit pendientes
 - **Repositorio:** <https://github.com/DanielCB096/sistema-maestro-core>
 - **Relacionado:** [ADR-021](ADR-021-nucleo-licencias.md), [ADR-022](ADR-022-manifiesto-version.md)
 
