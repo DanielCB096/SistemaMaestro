@@ -478,11 +478,27 @@ de visión y oclusión por raycast.
 - Verificación visual: muros, jugador, guardia, salida y HUD `Nivel 1 - A salvo`.
 - Commit: `8bba96c`.
 
+### Rebanada 2 — menú, nivel 2, interruptores y barrera
+
+- **2a (menú + niveles):** 1 intento, 140 s. Menú `LIGHTS OUT MAZE`, Enter para
+  jugar, nivel 2 con 3 guardias y transición con N.
+- **2b (interruptores + barrera):** 1 intento, 208 s. `BarrierGate` y
+  `SwitchPlate`; la barrera bloquea la salida y se abre 5 s con cualquiera de
+  las dos placas.
+- Pruebas: **12 Edit Mode + 9 Play Mode**, todas en verde.
+- Build Windows x64: 0 errores, 0 warnings; menú verificado en el ejecutable.
+- El juego quedó jugable con menú, 2 niveles, detección, barrera y reinicio.
+- **Intervenciones humanas:** ajuste de rutas de guardias, corrección de
+  `SwitchPlate` para detectar al jugador teletransportado y las pruebas.
+- **Mejora del entorno:** el ciclo reintenta Play Mode si arranca en vacío.
+
+Commit: `8d6ee98`.
+
 ### Pendiente de Lights Out Maze
 
-- Rebanada 2: menú, nivel 2, 3 guardias, 2 interruptores y barrera de 5 s.
-- Build Windows x64 y baseline de rendimiento.
-- Playtest humano.
+- Playtest humano completo del build.
+- Baseline de rendimiento propia del segundo juego.
+- Captura visual del nivel 2 (las pruebas lo cubren, falta evidencia de imagen).
 
 ### Pendiente del piloto
 
