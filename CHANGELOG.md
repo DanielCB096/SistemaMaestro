@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30 - Panel 0.3.0 y handoff
+
+- Panel 0.3.0: paquete de soporte ZIP con salud saneada, diagnóstico y equipo.
+- Sin clientes, folios, rutas locales ni ventas; 11 pruebas.
+- Paquete POSale preparado desde el script; prueba limpia y respaldo Centro Fit en casa.
+- Handoff con pasos exactos en `docs/09-pendientes/handoff-casa.md`.
+
+
 ## 2026-11-30 - Iniciativa 2027: blindaje y piloto
 
 - ChatGPT, Claude y Gemini: no abrir un quinto vertical; asegurar Centro Fit y validar POSale.

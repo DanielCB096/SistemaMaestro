@@ -4,7 +4,7 @@
 - **Modelos:** ChatGPT (producto), Claude (arquitectura y esfuerzo), Gemini (operación y campo)
 - **Método:** dos rondas.
 - **Pregunta:** con Estilo congelado y tres productos esperando piloto, ¿qué idear para 2027?
-- **Estado:** elegida "Blindaje y piloto"; no se abre un quinto producto.
+- **Estado:** en ejecución; ZIP de soporte listo (panel 0.3.0), POSale empaquetado, respaldo de Centro Fit pendiente en casa.
 
 ## Ronda 1
 

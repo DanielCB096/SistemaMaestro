@@ -1,7 +1,7 @@
 # Panel del dueño — diseño
 
 **Fecha:** 2026-11-30
-**Estado:** implementado en WPF 0.2.0 (2026-11-30) con cuatro productos; pendiente MSI, icono, firma y piloto.
+**Estado:** implementado en WPF 0.3.0 (2026-11-30) con cuatro productos y paquete de soporte; pendiente MSI, icono, firma y piloto.
 **Repositorio:** <https://github.com/DanielCB096/panel-dueno>
 **Decisión:** [ADR-024](../07-decisiones/ADR-024-panel-dueno.md).
 
@@ -107,9 +107,10 @@ Si solo lo abren cuando soporte se lo pide, no se invierte en la versión LAN.
 4. **Instalador MSI** y guía de instalación. — Guía lista; MSI pendiente.
 5. **Piloto con 3 dueños**; decidir LAN después.
 
-## Implementación 0.2.0
+## Implementación 0.3.0
 
-Commit `3488bac`, tag `v0.2.0`, CI verde. Incluye `estilo.json`.
+Commit `7da6916`, tag `v0.3.0`, CI verde. Incluye `estilo.json` y **Paquete de soporte**:
+ZIP con salud saneada, diagnóstico y equipo; sin clientes, folios, rutas ni ventas.
 
 - Repo `panel-dueno`: WPF sobre `net10.0-windows`, lógica en `PanelDueno.Logic` y 8 pruebas.
 - Lee `%ProgramData%\SistemaMaestro\health\` o una carpeta elegida; `instances.json` para rutas propias.

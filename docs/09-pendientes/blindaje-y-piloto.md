@@ -2,7 +2,7 @@
 
 - **Iniciativa:** siguiente bloque de SistemaMaestro
 - **Origen:** [Debate 2027](../03-producto/debate-iniciativa-2027.md)
-- **Estado:** aprobada; respaldo de SQL Server bloqueado por falta de SQL Server en esta PC
+- **Estado:** en ejecución; ZIP de soporte listo y paquete POSale preparado; respaldo de SQL Server pendiente en la PC de casa
 - **Regla:** no se abre un quinto producto ni se toca Estilo/Taller
 
 ## Entregables
@@ -11,8 +11,8 @@
 |---|---|---|
 | 1 | Respaldo diario de SQL Server en Centro Fit, retención 7 días, copia a USB | Restauración real con datos que cuadran |
 | 2 | Estado del respaldo en `health.json` y panel | “Último respaldo OK” visible |
-| 3 | ZIP de soporte desde el panel | Paquete reproducible sin datos de clientes |
-| 4 | Instalación limpia de POSale desde USB | Windows 10/11 sin SDK, sin pasos improvisados |
+| 3 | ZIP de soporte desde el panel — **hecho 0.3.0** | ZIP saneado con salud, diagnóstico y equipo |
+| 4 | Instalación limpia de POSale desde USB — **paquete preparado**; prueba en casa | Windows 10/11 sin SDK, sin pasos improvisados |
 | 5 | Hoja de piloto POSale de 30 días | Un piloto con fecha y responsable |
 
 ## Plan de 30 días
@@ -22,6 +22,10 @@
 - **Días 13–17:** instalación limpia de POSale.
 - **Días 18–25:** 15 visitas a tiendas; bitácora por visita.
 - **Días 26–30:** cierre de 1 piloto de POSale.
+
+## Handoff
+
+Sigue [handoff-casa.md](handoff-casa.md) para los pasos exactos en la PC de casa.
 
 ## Dónde se hace
 
