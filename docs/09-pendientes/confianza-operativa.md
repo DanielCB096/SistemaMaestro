@@ -1,7 +1,7 @@
 # Pendiente: confianza operativa
 
 - **Fecha:** 2026-11-30
-- **Estado:** propuesta aceptada como siguiente rebanada; implementación no iniciada
+- **Estado:** ampliada a [Blindaje y piloto](blindaje-y-piloto.md); respaldo pendiente en la PC de casa
 - **Origen:** [Debate de la siguiente rebanada](../03-producto/debate-siguiente-rebanada-2026-11-30.md)
 - **Decisión:** respaldo verificado de Centro Fit + restauración real + paquete de
   soporte en un clic. El actualizador firmado unificado se pospone.

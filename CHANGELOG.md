@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30 - Iniciativa 2027: blindaje y piloto
+
+- ChatGPT, Claude y Gemini: no abrir un quinto vertical; asegurar Centro Fit y validar POSale.
+- Elegida "Blindaje y piloto": respaldo SQL Server, restauración, ZIP de soporte, instalación POSale y hoja de piloto.
+- Estilo y Taller quedan congelados. Sin MSI ni actualizador.
+- El respaldo se implementa y prueba en la PC de casa por falta de SQL Server aquí.
+
+
 ## 2026-11-30 - Estilo Maestro congelado en 0.6.0
 
 - ChatGPT, Claude y Gemini: detener el desarrollo y validar en campo.

@@ -29,6 +29,7 @@
 - [Debate: cuarto sistema](03-producto/debate-cuarto-sistema-2026-11-30.md)
 - [Debate: release de Estilo](03-producto/debate-release-2026-11-30.md)
 - [Debate: cierre de Estilo](03-producto/debate-cierre-2026-11-30.md)
+- [Debate: iniciativa 2027](03-producto/debate-iniciativa-2027.md)
 
 ## 04 — Operación
 
