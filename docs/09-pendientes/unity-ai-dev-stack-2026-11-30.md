@@ -447,6 +447,43 @@ Commit: `5cd9de7`.
 
 Commit: `5bda5cb`.
 
+## Segundo juego — Lights Out Maze (en curso)
+
+Los tres modelos propusieron varios conceptos. Claude y Gemini recomendaron un
+juego de sigilo con conos de visión; ChatGPT propuso un puzzle de energía. Se
+eligió el sigilo por 2 de 3 y porque prueba capacidades nuevas: FSM, matemática
+de visión y oclusión por raycast.
+
+### Roadmap registrado
+
+`docs/workflows/multi-game-roadmap.md`:
+
+1. Crystal Explorer — completado.
+2. Lights Out Maze — en curso.
+3. Power Grid — pendiente.
+4. Gravity Shift — pendiente.
+5. Core Defense — pendiente.
+
+### Rebanada 1 — núcleo de sigilo
+
+- Proyecto independiente en `projects/lights-out` con Unity 6.3 LTS, URP,
+  Pipeline y MCP propios.
+- El agente creó en 2 intentos (327.6 s): `VisionMath`, `GuardState`,
+  `PlayerMotor`, `CameraFollow`, `GuardAgent`, `GameBootstrap` y ensamblados.
+- **Intervención humana:** las rutas de los guardias cruzaban muros; se
+  ajustaron a pasillos libres (z=7 y z=-8).
+- Pruebas escritas por el humano: **12 Edit Mode + 4 Play Mode**, todas en verde.
+- El ciclo se mejoró para reintentar Play Mode si arranca en vacío y para
+  tolerar el stderr de tests fallidos.
+- Verificación visual: muros, jugador, guardia, salida y HUD `Nivel 1 - A salvo`.
+- Commit: `8bba96c`.
+
+### Pendiente de Lights Out Maze
+
+- Rebanada 2: menú, nivel 2, 3 guardias, 2 interruptores y barrera de 5 s.
+- Build Windows x64 y baseline de rendimiento.
+- Playtest humano.
+
 ### Pendiente del piloto
 
 - Añadir una pantalla de reinicio explícita y condición de derrota (opcional).
