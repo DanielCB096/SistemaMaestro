@@ -1,8 +1,8 @@
 # Estilo Maestro — mejoras después de la instalación
 
 - **Fecha:** 2026-11-30
-- **Versión probada:** 0.4.0 instalada en `C:\EstiloMaestro`
-- **Actualizado:** 2026-11-30; clientes, reposición y reportes ya implementados
+- **Versión probada:** 0.5.0 instalada en `C:\EstiloMaestro`
+- **Actualizado:** 2026-11-30; clientes, reposición, reportes, respaldo diario, empalmes y cancelación implementados
 - **Origen:** recorrido completo de instalación limpia, demo y panel del dueño
 
 ## Lo que la instalación reveló y ya se corrigió
@@ -29,44 +29,50 @@
 | **Reporte por periodo** con empleado, servicio, día y CSV | Reporte del día con $510 y $96 de comisión |
 | **Migración con datos existentes** | 0.3.1 → 0.4.0 conservó la venta E-000001 y la caja |
 
+## Completado en 0.5.0
+
+| Mejora | Evidencia |
+|---|---|
+| **Respaldo automático diario** | Un respaldo al abrir; el segundo arranque del día no duplica |
+| **Validación de empalmes** | 17:30 contra turno de 17:00 rechazado; 20:00 permitido |
+| **Cancelar con motivo y responsable** | Turno cancelado visible en agenda y horario liberado |
+| **Migración con datos existentes** | 0.4.0 → 0.5.0 conservó ventas, clientes y caja |
+
 ## Pendientes priorizados
 
 ### P1 — Para poder operar una semana real
 
 | # | Mejora | Por qué | Esfuerzo | Criterio |
 |---|---|---|---|---|
-| 1 | **Respaldo automático diario** | Hoy el respaldo es manual | S | Un respaldo por día al abrir y aviso si falla |
-| 2 | **Recordatorio local de turnos** | Reduce ausencias sin depender de WhatsApp | M | Aviso en la agenda del día y del siguiente |
+| 1 | **Recordatorio local de turnos** | Reduce ausencias sin depender de WhatsApp | M | Aviso en la agenda del día y del siguiente |
+| 2 | **Propinas y descuentos** por venta | Común en barbería; hoy no existen | M | Propina y descuento quedan en la venta y el corte |
 
 ### P2 — Calidad de operación
 
 | # | Mejora | Por qué | Esfuerzo |
 |---|---|---|---|
-| 5 | Validar **empalme de turnos** por empleado | Se pueden agendar dos clientes a la misma hora | S |
-| 6 | **Propinas y descuentos** por venta | Común en barbería; hoy no existen | M |
-| 7 | **Cancelar turno con motivo** y registrar quién | Hoy se cancela sin rastro | S |
-| 8 | **Recordatorio local** de turnos (sin API de WhatsApp) | Reduce ausencias | M |
-| 9 | **Recuperación de PIN** con procedimiento de soporte | Si se olvida, hoy no hay salida desde la app | S |
-| 10 | **Historial de ventas** de varios días con reimpresión | Solo se ve el día actual | S |
+| 3 | **Recuperación de PIN** con procedimiento de soporte | Si se olvida, hoy no hay salida desde la app | S |
+| 4 | **Historial de ventas** de varios días con reimpresión | Solo se ve el día actual | S |
+| 5 | **Multi-estación** en la misma PC o tablet | Varias recepcionistas o cajas | L |
 
 ### P3 — Distribución y soporte
 
 | # | Mejora | Por qué | Esfuerzo |
 |---|---|---|---|
-| 11 | **Icono del ejecutable** y acceso directo | La app se ve genérica | S |
-| 12 | **Bandeja del sistema** o servicio Windows | Cerrar la consola apaga el sistema | M |
-| 13 | **Inno Setup** con accesos directos | El piloto va por USB; después hará falta instalador | M |
-| 14 | **Prueba con impresora térmica física** de 58 mm | El ticket está probado en pantalla, no en papel | S |
-| 15 | **Firma de código** | Solo cuando las ventas la justifiquen | L |
+| 6 | **Icono del ejecutable** y acceso directo | La app se ve genérica | S |
+| 7 | **Bandeja del sistema** o servicio Windows | Cerrar la consola apaga el sistema | M |
+| 8 | **Inno Setup** con accesos directos | El piloto va por USB; después hará falta instalador | M |
+| 9 | **Prueba con impresora térmica física** de 58 mm | El ticket está probado en pantalla, no en papel | S |
+| 10 | **Firma de código** | Solo cuando las ventas la justifiquen | L |
 
 ## Recomendación
 
-El siguiente bloque debería ser **respaldo automático diario + validación de
-empalme de turnos + cancelar con motivo**. Son cambios pequeños que evitan
-pérdidas y pleitos; después, propinas y recordatorios.
+El producto ya cubre el flujo diario completo. El siguiente bloque debería ser
+**propinas/descuentos + recordatorio local + PIN recuperable**, y en paralelo
+salir a la validación de campo con 15 visitas y 4 preventas.
 
-La validación de campo con 15 visitas y 4 preventas sigue siendo la puerta para
-el release público, no una función más.
+La validación sigue siendo la puerta para el release público, no una función
+más. Sin preventas, no se justifica Inno Setup ni firma de código.
 
 ## Lo que no se debe hacer todavía
 

@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-30 - Estilo Maestro 0.5.0
+
+- Respaldo automático diario al abrir; no duplica el del mismo día.
+- Agenda rechaza empalmes por empleado según la duración del servicio.
+- Cancelar exige motivo y responsable; el turno libera el horario.
+- Esquema v4; 30 pruebas; migración verificada desde 0.4.0.
+- Tag `v0.5.0`.
+
+
 ## 2026-11-30 - Estilo Maestro 0.4.0
 
 - Clientes con historial, visitas y total; turnos y ventas ligados al cliente.
