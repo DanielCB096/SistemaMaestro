@@ -1,7 +1,7 @@
 # Núcleo delgado de SistemaMaestro
 
 **Fecha:** 2026-11-30
-**Estado:** licencias 0.1.0 en el núcleo e integradas en Taller 0.3.0; POSale y Centro Fit pendientes.
+**Estado:** licencias 0.1.0 integradas en Taller 0.3.0; manifiesto 0.2.0 implementado sin integrar; POSale y Centro Fit pendientes.
 **Repo:** <https://github.com/DanielCB096/sistema-maestro-core> (tag `v0.1.0`).
 **Decisión:** [ADR-021](../07-decisiones/ADR-021-nucleo-licencias.md).
 
@@ -88,6 +88,14 @@ sistema-maestro verify --public public.pem --file licencia.sml --product taller
 - Tiene pruebas claras y no toca bases de datos.
 - Permite validar el patrón de extracción antes de intentar respaldos o panel.
 - Es reversible: un producto puede seguir con su licencia actual mientras migra.
+
+## Manifiesto 0.2.0
+
+- Payload: producto, versión, esquema, fecha, URL, SHA-256, canal y notas.
+- Firma RSA-PSS/SHA-256 y verificación con la llave pública del producto.
+- CLI `manifest create` / `manifest verify`.
+- Evaluador: actualización disponible, respaldo por esquema y rechazo de downgrade.
+- No descarga ni instala: cada producto conserva su instalador y rollback.
 
 ## Siguientes rebanadas
 

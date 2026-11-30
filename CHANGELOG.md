@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-30 - Manifiesto de versión 0.2.0 en el núcleo
+
+- Manifiesto firmado con producto, versión, esquema, URL, SHA-256, canal y notas.
+- CLI `manifest create`/`verify` y evaluador de actualización con respaldo por esquema.
+- Núcleo multi-target `net8.0;net10.0`; 22 pruebas. Sin integrar todavía en productos.
+
+
 ## 2026-11-30 - Licencias del núcleo integradas en Taller 0.3.0
 
 - Taller usa `SistemaMaestro.Core` como submódulo: prueba de 30 días, licencia `.sml`, aviso de soporte y licencia inválida sin bloquear.

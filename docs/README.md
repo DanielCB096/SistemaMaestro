@@ -69,6 +69,7 @@
 - [ADR-018 - Taller & Servicio Express](07-decisiones/ADR-018-taller-servicio-express.md)
 - [ADR-020 - Aprobación de cotización por WhatsApp](07-decisiones/ADR-020-taller-aprobacion-whatsapp.md)
 - [ADR-021 - Núcleo delgado: licencias](07-decisiones/ADR-021-nucleo-licencias.md)
+- [ADR-022 - Manifiesto de versión](07-decisiones/ADR-022-manifiesto-version.md)
 - [Clara — finanzas personales del dueño](03-producto/clara-finanzas.md)
 - [Plantilla](07-decisiones/ADR-000-plantilla.md)
 
