@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-30 - Publicación para el panel del dueño
+
+- Núcleo 0.4.0: `HealthPanelRules` (verde/ámbar/rojo/gris) y `HealthPublisher`; 41 pruebas.
+- Taller 0.4.1, POSale y Centro Fit publican su estado en `%ProgramData%\SistemaMaestro\health\`.
+- Probado en vivo con Taller: `taller.json` con versión, esquema y licencia.
+- Siguiente: app Windows de solo lectura.
+
+
 ## 2026-11-30 - Diseño del panel del dueño
 
 - Tres IAs debatieron app Windows, panel LAN y alternativas; se elige app Windows de solo lectura.

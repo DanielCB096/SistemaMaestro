@@ -1,7 +1,7 @@
 # Panel del dueño — diseño
 
 **Fecha:** 2026-11-30
-**Estado:** diseño aprobado; implementación pendiente.
+**Estado:** diseño aprobado; publicación y reglas implementadas; app pendiente.
 **Decisión:** [ADR-024](../07-decisiones/ADR-024-panel-dueno.md).
 
 ## Problema
@@ -47,9 +47,11 @@ Taller ─┘                         │
   2. `%ProgramData%\SistemaMaestro\instances.json` para instalaciones con rutas
      personalizadas.
   3. Selector manual de carpeta para soporte.
-- **Publicación:** cada producto escribe una copia de su `health.json` en la
-  carpeta común al arrancar, al respaldar y al cambiar licencia. Si no puede,
-  registra su ruta en `instances.json`.
+- **Publicación:** implementada. Taller 0.4.1, POSale y Centro Fit escriben
+  `taller.json`, `posale.json` y `centrofit.json` en `%ProgramData%\SistemaMaestro\health\`
+  al arrancar, al respaldar y al cambiar licencia. Si no hay permiso, el producto
+  sigue funcionando y el panel muestra gris. `instances.json` queda para rutas
+  personalizadas.
 - **Validación:** contrato del núcleo; archivo ausente, viejo o inválido se
   muestra como **Desconocido** (gris), nunca como correcto.
 - **Antigüedad:** `generatedAt` mayor a 24 h se marca gris/ámbar; un “todo OK”
@@ -97,8 +99,8 @@ Si solo lo abren cuando soporte se lo pide, no se invierte en la versión LAN.
 
 ## Plan de implementación
 
-1. **Publicar health.json en la carpeta común** desde los tres productos (o registrar ruta).
-2. **Reglas del panel en el núcleo**: `HealthPanelRules` con pruebas de semáforo y antigüedad.
+1. **Publicar health.json en la carpeta común** desde los tres productos (o registrar ruta). — **Hecho**
+2. **Reglas del panel en el núcleo**: `HealthPanelRules` con pruebas de semáforo y antigüedad. — **Hecho (0.4.0)**
 3. **App Windows** de solo lectura con descubrimiento y tarjetas.
 4. **Instalador MSI** y guía de instalación.
 5. **Piloto con 3 dueños**; decidir LAN después.

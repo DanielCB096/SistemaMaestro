@@ -1,7 +1,7 @@
 # ADR-024 — Panel del dueño: app Windows de solo lectura
 
 - **Fecha:** 2026-11-30
-- **Estado:** Aceptado para implementación; app y publicación pendientes
+- **Estado:** Aceptado; publicación en ProgramData y reglas del semáforo implementadas (2026-11-30); app pendiente
 - **Producto:** [Panel del dueño](../03-producto/panel-dueno.md)
 - **Relacionado:** [ADR-023](ADR-023-reporte-salud.md)
 
