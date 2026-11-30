@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-30 - POSale usa el núcleo de licencias
+
+- POSale integra `SistemaMaestro.Core` como submódulo y `LicenciaFirma` como adaptador, conservando el formato `.poslic` y las licencias ya emitidas.
+- El núcleo 0.2.3 acepta `firma` legado y fechas ISO con zona; 546 pruebas en POSale y CI con submódulos.
+- Centro Fit queda como único producto sin integrar licencias del núcleo.
+
+
 ## 2026-11-30 - Manifiesto de versión 0.2.0 en el núcleo
 
 - Manifiesto firmado con producto, versión, esquema, URL, SHA-256, canal y notas.

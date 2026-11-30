@@ -1,7 +1,7 @@
 # ADR-021 — Núcleo delgado: licencias compartidas
 
 - **Fecha:** 2026-11-30
-- **Estado:** Aceptado; licencias integradas en Taller 0.3.0 (2026-11-30)
+- **Estado:** Aceptado; licencias integradas en Taller 0.3.0 y POSale (2026-11-30)
 - **Hito:** Núcleo SistemaMaestro
 - **Repositorio:** <https://github.com/DanielCB096/sistema-maestro-core>
 

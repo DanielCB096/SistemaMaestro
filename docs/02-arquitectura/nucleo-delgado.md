@@ -1,7 +1,7 @@
 # Núcleo delgado de SistemaMaestro
 
 **Fecha:** 2026-11-30
-**Estado:** licencias 0.1.0 integradas en Taller 0.3.0; manifiesto 0.2.0 implementado sin integrar; POSale y Centro Fit pendientes.
+**Estado:** licencias integradas en Taller 0.3.0 y POSale; manifiesto 0.2.0 implementado sin integrar; Centro Fit pendiente.
 **Repo:** <https://github.com/DanielCB096/sistema-maestro-core> (tag `v0.1.0`).
 **Decisión:** [ADR-021](../07-decisiones/ADR-021-nucleo-licencias.md).
 
