@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-30 - Núcleo delgado: licencias compartidas
+
+- Primer repositorio del núcleo (`sistema-maestro-core`) con licencias offline firmadas, compatibilidad con POSale y CLI de emisión.
+- 13 pruebas y paquete NuGet local; sin integrar todavía en productos.
+- Decisión y alcance en ADR-021; siguiente rebanada: manifiesto de versión.
+
+
 ## 2026-11-30 - Taller pausado tras el MVP 0.2.0
 
 - Taller & Servicio Express queda funcional en `v0.2.0` (aprobación de cotización, devoluciones, 27 pruebas) y pausado hasta el piloto.
