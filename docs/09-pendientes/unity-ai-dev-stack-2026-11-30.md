@@ -546,6 +546,39 @@ separada, siguiendo la recomendación de las tres IAs.
 - Playtest humano.
 - El nivel 2 se verificó por lógica y captura; falta una sesión jugada.
 
+## Cuarto juego — Gravity Shift (completado)
+
+Plataformas 3D con inversión de gravedad en un solo eje, siguiendo el contrato
+de integración.
+
+### Rebanadas
+
+| Rebanada | Intentos | Tiempo | Resultado |
+|---|---|---|---|
+| 1 — núcleo + nivel 1 | 1 | 251 s | `GravityState`, `GravityMotor`, cámara, sala con techo y salida superior |
+| 2 — menú + nivel 2 | 1 | 383 s | Menú, sala 24×24, peligro móvil y salida superior |
+
+### Verificación
+
+| Prueba | Resultado |
+|---|---|
+| Edit Mode | **4/4** (signo, toggle, doble toggle, reset) |
+| Play Mode | **11/11** (toggle sin teleport, aterrizaje en techo, salida, reinicio, menú, nivel 2, peligro, invariantes) |
+| Build Windows x64 | **0 errores, 0 warnings** |
+| Smoke test | **PASS** |
+| Rendimiento (5 corridas) | Mediana **343 FPS**, p1 mediana **155**, 0 errores |
+| Baseline + verificador | `projects/gravity-shift/docs/perf_baseline.json` → PASS |
+| Capturas | Menú y nivel 2 en el ejecutable |
+
+- Build: `projects/gravity-shift/Builds/GravityShift/GravityShift.exe`.
+- Commit: `17f670d`.
+- Fallos propios corregidos: aislamiento entre tests y altura del centro del
+  jugador al comprobar la salida (eran errores de las pruebas, no del juego).
+
+### Pendiente de Gravity Shift
+
+- Playtest humano.
+
 ### Instrumentación tras la serie (2026-11-30)
 
 Las tres IAs coincidieron en que los fallos no eran de lógica, sino de
