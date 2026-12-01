@@ -579,6 +579,50 @@ de integración.
 
 - Playtest humano.
 
+## Quinto juego — Core Defense (completado)
+
+Arena de defensa con oleadas, torretas, economía y núcleo, con simulación pura
+determinista separada de la presentación.
+
+### Rebanadas
+
+| Rebanada | Intentos | Tiempo | Resultado |
+|---|---|---|---|
+| 1 — simulación pura | 1 | 205 s | Núcleo, enemigos, torres, oleadas, energía, victoria/derrota |
+| 2 — presentación | 1 | 236 s | Arena, vistas, pooling, HUD, teclas 1–4 y R |
+| 3 — menú + nivel 2 | 1 | 201 s | Menú, 4 oleadas más rápidas, transición con N |
+
+### Verificación
+
+| Prueba | Resultado |
+|---|---|
+| Edit Mode | **13/13** (spawn, movimiento, daño, torres, derrota, determinismo, nivel 2) |
+| Play Mode | **9/9** (HUD, torres, reinicio, enemigos, derrota, menú, nivel 2) |
+| Build Windows x64 | **0 errores, 0 warnings** |
+| Smoke test | **PASS** |
+| Rendimiento (5 corridas) | Mediana **329 FPS**, p1 mediana **154**, 0 errores |
+| Baseline + verificador | `projects/core-defense/docs/perf_baseline.json` → PASS |
+| Capturas | Menú y nivel 2 en el ejecutable |
+
+- Build: `projects/core-defense/Builds/CoreDefense/CoreDefense.exe`.
+- Commit: `c2058bc`.
+- Fallos propios corregidos: expectativa de 0 enemigos al inicio y mensaje de
+  HUD en el nivel 2 (eran errores de las pruebas).
+
+### Serie completa — 5 juegos
+
+| Juego | Tests | Build | Smoke | Perf mediana / p1 | Playtest |
+|---|---|---|---|---|---|
+| Crystal Explorer | 24 | ✅ | PASS | 909 / 476* | ✅ |
+| Lights Out Maze | 23 | ✅ | PASS | 941 / 681 | ✅ |
+| Power Grid | 22 | ✅ | PASS | 429 / 218 | ✅ |
+| Gravity Shift | 15 | ✅ | PASS | 343 / 155 | ⏳ |
+| Core Defense | 22 | ✅ | PASS | 329 / 154 | ⏳ |
+
+**Total: 106 pruebas, 5 builds limpios, 5 baselines de rendimiento.**
+
+\* Crystal Explorer usó 2 corridas; el resto, 5.
+
 ### Instrumentación tras la serie (2026-11-30)
 
 Las tres IAs coincidieron en que los fallos no eran de lógica, sino de
