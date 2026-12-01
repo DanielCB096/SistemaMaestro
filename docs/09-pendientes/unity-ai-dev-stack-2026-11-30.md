@@ -546,6 +546,28 @@ separada, siguiendo la recomendación de las tres IAs.
 - Playtest humano.
 - El nivel 2 se verificó por lógica y captura; falta una sesión jugada.
 
+### Instrumentación tras la serie (2026-11-30)
+
+Las tres IAs coincidieron en que los fallos no eran de lógica, sino de
+desalineación con Unity. Se añadió:
+
+- **Contrato de integración obligatorio**:
+  `docs/standards/unity-integration-contract.md` (shaders, triggers con
+  CharacterController, geometría lógica vs. mundo, referencias, build y
+  evidencia). Enlazado desde `AGENTS.md`.
+- **Ficha de métricas comparable**: `docs/workflows/game-metrics.md`, con los
+  datos de los tres juegos y las fórmulas de autonomía.
+- **Pruebas de invariantes espaciales** en los tres proyectos:
+  - Crystal Explorer: cristales dentro del suelo, spawn sin obstáculos, nivel 2
+    con 7 cristales y peligro. **9 Edit + 15 Play**.
+  - Lights Out: rutas de guardias sin muros, nivel 2 con 3 guardias y 2
+    interruptores. **12 Edit + 11 Play**.
+  - Power Grid: coordenadas del nivel 1 y del grafo de bifurcación del nivel 2.
+    **12 Edit + 10 Play**.
+- **Total de la serie: 69 pruebas en verde.**
+
+Commit: `6987ce5`.
+
 ### Evaluación de las IAs (2026-11-30)
 
 - Las tres coinciden: repetibilidad **prometedora pero no demostrada** con n=2.
