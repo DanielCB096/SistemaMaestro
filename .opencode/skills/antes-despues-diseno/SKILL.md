@@ -61,6 +61,14 @@ powershell -File compare.ps1 `
 - Si la comparativa documenta una decisión, copiarla a `docs/capturas/` y
   enlazarla desde el ADR o el documento de diseño correspondiente.
 
+## Entrega al usuario
+
+El chat puede no renderizar enlaces a imágenes del disco. Después de generar la
+comparativa, ábrela en el panel de archivos con `browser.tabs.open({ path })`
+usando una ruta **dentro del workspace**, y pega también la ruta relativa en el
+mensaje. Si el usuario dice que no la ve, vuelve a abrirla y ofrece las dos
+imágenes por separado.
+
 ## Qué mirar al juzgar
 
 1. ¿Se distingue el cambio a **tamaño real de juego**, no con zoom?
