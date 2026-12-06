@@ -1,6 +1,6 @@
 # Kit de piloto POSale — preparado para cuando haya tienda
 
-**Estado:** preparado; **no iniciado** porque todavía no hay tienda piloto.  
+**Estado:** kit generado 2026-12-06 (POSale 1.0.0, 552/552 pruebas); **no iniciado** porque todavía no hay tienda piloto. Pendientes de campo: C1 instalación limpia, C2 segundo equipo/licencia, C3 corte de energía, C4 escáner y C5 operación autónoma del dueño.  
 **Decisión:** el piloto de POSale sigue siendo la prioridad comercial, pero se ejecuta cuando exista una tienda disponible. Mientras tanto se inicia la validación de Taller & Servicio Express.  
 **Documentación base:** [`tienda/SistemaTienda/docs/08-piloto`](https://github.com/DanielCB096/tienda/tree/main/SistemaTienda/docs/08-piloto).
 

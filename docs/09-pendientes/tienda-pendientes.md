@@ -6,6 +6,8 @@
 
 > Nada de esta lista bloquea el uso diario en Windows. Lo que sigue se ordena por lo que más acerca a una venta real y a un piloto estable.
 
+**Estado 2026-12-06:** `main` en **552/552** pruebas; paquete `POSale-1.0.0` y `Kit-Piloto-1.0.0` generados. Instalación, actualización 1.0.0→1.0.1 y reversión probadas en carpeta temporal. Pendientes de campo: C1 PC limpia, C2 segundo equipo/licencia, C3 corte de energía, C4 escáner y C5 operación autónoma. Ver [`piloto-posale/estado-2026-12-06.md`](piloto-posale/estado-2026-12-06.md).
+
 ## 1. Campo y validación (no requiere código)
 
 | # | Pendiente | Prioridad | Cómo cerrarlo |
