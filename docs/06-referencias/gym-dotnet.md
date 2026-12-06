@@ -35,8 +35,8 @@ Fuente de reglas y patrones (identidad, MFA, backups, operación, componentes UI
 
 ## Estado 2026-11-29
 
-- **Producción:** servicio `centrofitgymservice` en **1.7.16**, healthy desde el 2026-11-29 14:46.
-- **1.7.17:** preparada y **validada en staging** el 2026-12-06: licencias offline del núcleo, página **Licencia**, `health.json` y publicación para el panel. **181/181** pruebas, MSI de 48.35 MB. **Pendiente desplegar con UAC** y probar una licencia válida. Evidencia: [`pruebas-staging-2026-12-06-licencias.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-staging-2026-12-06-licencias.md).
+- **Producción:** servicio `centrofitgymservice` en **1.7.17**, healthy desde el 2026-12-06 15:30.
+- **1.7.17:** licencias offline del núcleo, página **Licencia** y `health.json` para el panel. Desplegado con respaldo y rollback; licencia en prueba de 30 días, `/api/health/report` 200 e importación inválida 400. Incidente: el servicio no podía escribir `health.json` en Program Files; se creó el archivo y se dio modificación a la cuenta del servicio. **Deuda 1.7.18:** tolerar ese fallo. Evidencia: [`despliegue-1.7.17-2026-12-06.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.17-2026-12-06.md).
 - **1.7.15:** congelamiento que **extiende el vencimiento** por los días reales (ventana 7–30, sin prorrateo). Desplegado con respaldo y rollback; prueba real de 7 días → `2026-12-29 → 2027-01-05`; datos temporales eliminados. Evidencia: [`despliegue-1.7.15-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.15-2026-11-29.md).
 - **1.7.16:** corrige los hallazgos de la simulación: acceso manual validado (excepción auditada), **Congelar/Reanudar** en la UI y permisos granulares de reportes (incluye listado/borrado de programados). **174/174** pruebas, build de frontend y verificación en producción; datos temporales eliminados. Evidencia: [`despliegue-1.7.16-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.16-2026-11-29.md).
 - **1.7.14:** desplegado con MSI, respaldo verificado y rollback en `D:\GymRollback\20261129_pre_1.7.14`. `/health` 200, 14/14 módulos, 42 tablas y `audit.view`. El primer MSI se generó sin `wwwroot/index.html` (panel 404); se restauró el frontend y se reconstruyó el MSI. Evidencia: [`despliegue-1.7.14-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.14-2026-11-29.md).
@@ -47,7 +47,7 @@ Fuente de reglas y patrones (identidad, MFA, backups, operación, componentes UI
 - **Simulación de día real (2026-11-29):** 9 socios, pagos cash/card/transfer, accesos, congelamiento, cancelación y caja ($7,300 esperado vs $7,295 contado). Hallazgos **corregidos en 1.7.16**: acceso manual validado, UI de congelar/reanudar y permisos granulares de reportes. Datos eliminados. Evidencia: [`pruebas-produccion-dia-simulado-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-produccion-dia-simulado-2026-11-29.md).
 - **Pendiente menor:** al cerrar caja con faltante, el sistema muestra la diferencia pero no pide confirmación adicional antes de cerrar. No bloquea operar; queda para una versión futura.
 - **Cobranza (C1):** rama `feat/collections-shadow` con cobranza en modo aviso y exportación; **pausada** y etiquetada `c1-shadow-pausado-2026-11-29`. Se reevalúa con 30 socios activos o 30 días.
-- **Siguiente:** desplegar 1.7.17 cuando haya UAC, probar una licencia válida, operar y captar socios; C1 con 30 socios o 30 días.
+- **Siguiente:** corregir en 1.7.18 la escritura de `health.json`, probar una licencia válida, operar y captar socios; C1 con 30 socios o 30 días.
 
 Documentos de trabajo en el repo `gym-dotnet`:
 
@@ -60,6 +60,7 @@ Documentos de trabajo en el repo `gym-dotnet`:
 - [`docs/pruebas-staging-2026-11-29-hallazgos.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-staging-2026-11-29-hallazgos.md)
 - [`docs/despliegue-1.7.15-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.15-2026-11-29.md)
 - [`docs/despliegue-1.7.16-2026-11-29.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.16-2026-11-29.md)
+- [`docs/despliegue-1.7.17-2026-12-06.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/despliegue-1.7.17-2026-12-06.md)
 - [`docs/pruebas-staging-2026-12-06-licencias.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/pruebas-staging-2026-12-06-licencias.md)
 - [`docs/licencia-nucleo.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/licencia-nucleo.md)
 - [`docs/operacion-primer-dia.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/operacion-primer-dia.md)
