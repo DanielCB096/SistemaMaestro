@@ -80,10 +80,11 @@ Este repositorio es la **fuente de verdad documental** de SistemaMaestro. El có
 
 ## Siguiente paso
 
-**Trabajo activo: gym-dotnet.** Producción en **1.7.16** (desplegado 2026-11-29 14:46, healthy, 42 tablas); corrige los hallazgos del día real: acceso manual validado con excepción auditada, **Congelar/Reanudar** en la UI y permisos granulares de reportes. La **guía de operación del primer día** está lista. **C1 queda pospuesta** hasta tener socios reales. El piloto de POSale espera tienda; Taller sigue en pausa. Ver [`docs/06-referencias/gym-dotnet.md`](docs/06-referencias/gym-dotnet.md).
+**Trabajo activo: gym-dotnet.** Producción en **1.7.16** (healthy, 42 tablas); **1.7.17** con licencias offline del núcleo, página **Licencia** y `health.json` para el panel está **preparada y validada en staging** (181/181), pendiente de desplegar con UAC. Falta probar una licencia válida (requiere la llave privada). **C1 queda pospuesta** hasta tener socios reales. El piloto de POSale espera tienda; Taller sigue en pausa. Ver [`docs/06-referencias/gym-dotnet.md`](docs/06-referencias/gym-dotnet.md).
 
-1. Operar y captar los primeros **socios reales** siguiendo [`operacion-primer-dia.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/operacion-primer-dia.md).
-2. Reevaluar **C1 (cobranza)** con 30 socios activos o 30 días de operación.
-3. POSale: el [kit de piloto](docs/09-pendientes/piloto-posale/README.md) está listo; se ejecuta cuando exista tienda.
-4. Taller: [plan de validación](docs/01-plan/taller-plan-validacion.md) documentado y en pausa.
+1. Desplegar **1.7.17** cuando haya ventana/UAC y probar la importación de una licencia válida.
+2. Operar y captar los primeros **socios reales** siguiendo [`operacion-primer-dia.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/operacion-primer-dia.md).
+3. Reevaluar **C1 (cobranza)** con 30 socios activos o 30 días de operación.
+4. POSale: el [kit de piloto](docs/09-pendientes/piloto-posale/README.md) está listo; se ejecuta cuando exista tienda.
+5. Taller: [plan de validación](docs/01-plan/taller-plan-validacion.md) documentado y en pausa.
 
