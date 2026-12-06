@@ -80,12 +80,11 @@ Este repositorio es la **fuente de verdad documental** de SistemaMaestro. El có
 
 ## Siguiente paso
 
-**Trabajo activo: gym-dotnet.** Producción en **1.7.17** (desplegado 2026-12-06 15:30, healthy, 42 tablas): licencias offline del núcleo, página **Licencia** y `health.json` para el panel. Licencia en prueba de 30 días; falta probar una licencia válida (requiere la llave privada). Queda como deuda tolerar el fallo de escritura local de `health.json` en 1.7.18. **C1 queda pospuesta** hasta tener socios reales. El piloto de POSale espera tienda; Taller sigue en pausa. Ver [`docs/06-referencias/gym-dotnet.md`](docs/06-referencias/gym-dotnet.md).
+**Trabajo activo: gym-dotnet.** Producción en **1.7.18** (desplegado 2026-12-06 15:57, healthy, 42 tablas): licencias offline del núcleo, página **Licencia**, `health.json` para el panel y escritura tolerante a permisos. Licencia en prueba de 30 días; falta probar una licencia válida (requiere la llave privada). **C1 queda pospuesta** hasta tener socios reales. El piloto de POSale espera tienda; Taller sigue en pausa. Ver [`docs/06-referencias/gym-dotnet.md`](docs/06-referencias/gym-dotnet.md).
 
-1. Corregir en **1.7.18** la escritura de `health.json` para que no dependa de permisos en Program Files.
-2. Probar una **licencia válida** cuando esté disponible la llave privada.
-3. Operar y captar los primeros **socios reales** siguiendo [`operacion-primer-dia.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/operacion-primer-dia.md).
-4. Reevaluar **C1 (cobranza)** con 30 socios activos o 30 días de operación.
-5. POSale: el [kit de piloto](docs/09-pendientes/piloto-posale/README.md) está listo; se ejecuta cuando exista tienda.
-6. Taller: [plan de validación](docs/01-plan/taller-plan-validacion.md) documentado y en pausa.
+1. Probar una **licencia válida** cuando esté disponible la llave privada.
+2. Operar y captar los primeros **socios reales** siguiendo [`operacion-primer-dia.md`](https://github.com/DanielCB096/gym-dotnet/blob/main/docs/operacion-primer-dia.md).
+3. Reevaluar **C1 (cobranza)** con 30 socios activos o 30 días de operación.
+4. POSale: el [kit de piloto](docs/09-pendientes/piloto-posale/README.md) está listo; se ejecuta cuando exista tienda.
+5. Taller: [plan de validación](docs/01-plan/taller-plan-validacion.md) documentado y en pausa.
 
