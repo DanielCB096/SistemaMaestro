@@ -244,15 +244,14 @@ instalado en `C:\POSale-pruebas` con datos demo. Script: `scripts/verificacion-u
 
 ### Hallazgos
 
-**F-1 — La versión visible dice "POSale 0.1".**
-`SistemaTienda.Maui/Pages/AjustesPage.xaml` línea 172 tiene el texto fijo, aunque el
-paquete es 1.0.0. Confunde al cliente y al soporte. Corrección propuesta: mostrar
-`AppInfo.Current.VersionString`. Se corrige en 1.0.1 junto con lo demás.
+**F-1 — La versión visible decía "POSale 0.1". CORREGIDO en 1.0.1.**
+`AjustesPage.xaml` tenía el texto fijo. Ahora la pantalla lee la versión publicada y
+muestra "POSale 1.0.1" (verificado en la corrida del paquete 1.0.1).
 
-**F-2 — Exportar CSV/PDF usa "compartir", no "guardar como".**
-El archivo se genera en `Cache` de la app y se abre el menú de compartir. En Windows,
-si no hay destino, parece que no pasó nada. Corrección propuesta: en Windows ofrecer
-"Guardar como" y en Android mantener compartir.
+**F-2 — Exportar CSV/PDF usaba "compartir". CORREGIDO en 1.0.1.**
+En Windows el archivo se guarda en `Descargas` y la app avisa la ruta; en Android sigue
+compartiendo. Verificado: `C:\Users\PC\Downloads\reporte-utilidad-20261206-172844.csv`
+y el PDF equivalente, con aviso "Se guardó en: …".
 
 **O-1 — Ticket en espera retomado sigue en la lista** con la nota "Retomado por ti (sin
 cobrar)" hasta que se cobra. Es correcto, pero debe explicarse en el manual del cajero.
