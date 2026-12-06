@@ -213,3 +213,56 @@ PIN del escenario demo: el que imprimió el comando (por defecto `1234` para el 
 - Fallas abiertas: __________________________________________________
 - Con esto se cierran del plan de pruebas: T18, T19, T21, T22, T23, T24, T25, T37,
   T38, T39 y las pruebas C1, C2, C3, C5 del piloto.
+
+## Resultados de la corrida del 2026-12-06 (automatizada)
+
+Método: automatización de la ventana real de Windows (UI Automation) sobre el paquete
+instalado en `C:\POSale-pruebas` con datos demo. Script: `scripts/verificacion-ui.ps1`.
+
+| Punto | Resultado | Evidencia |
+|---|---|---|
+| A2/A4 Acceso con PIN | OK | Entra como Dueño |
+| A5/A6 Licencia | OK | "Quedan 30 día(s) de prueba"; sección Licencia en Ajustes |
+| B1 Búsqueda sin acentos | OK | "azucar" encuentra Azúcar 1 kg |
+| B2 Escaneo por código | OK | Código 7501000000001 agrega Arroz |
+| B2b Producto agotado | OK | Bloquea con "No hay stock disponible (stock 0)" |
+| B4 Efectivo con cambio | OK | Venta #25, cambio .00 |
+| B5 Tarjeta | OK | Venta #26, comisión .98 descontada de utilidad |
+| B6 Mixta | OK | Venta #27,  efectivo +  tarjeta, suma validada |
+| B7 Descuento por producto | OK | 10% en Sal 1 kg: total .60 |
+| B9 Descuento a toda la venta | OK | 20%: total .20 |
+| B10 Ticket con QR | OK | Totales, IVA y métodos coinciden |
+| C1-C3 Tickets en espera | OK | Se guarda, sobrevive al cierre de la app, retoma sin reservar stock (Azúcar 58) |
+| D1-D2 Anulación | OK | Pide motivo y luego "ANULAR"; stock devuelto |
+| D2b Reembolso en efectivo | OK | Retiro de caja -.00 visible en Caja |
+| E2 Entrada con costo nuevo | OK | Stock 49→59, costo .00→.50, total .00 |
+| E4 Merma | OK | Stock 59→58, costo perdido .50 |
+| J1-J8 Reportes | OK | Utilidad bruta/neta, métodos, categorías, ventas por día, rango |
+| J6 CSV | OK (con reserva) | Archivo correcto; ver hallazgo F-2 |
+| J7 PDF | OK (con reserva) | PDF generado; ver hallazgo F-2 |
+| K1 Respaldo manual | OK | `tienda-20261206-171550-manual.db` (300 KB) |
+
+### Hallazgos
+
+**F-1 — La versión visible dice "POSale 0.1".**
+`SistemaTienda.Maui/Pages/AjustesPage.xaml` línea 172 tiene el texto fijo, aunque el
+paquete es 1.0.0. Confunde al cliente y al soporte. Corrección propuesta: mostrar
+`AppInfo.Current.VersionString`. Se corrige en 1.0.1 junto con lo demás.
+
+**F-2 — Exportar CSV/PDF usa "compartir", no "guardar como".**
+El archivo se genera en `Cache` de la app y se abre el menú de compartir. En Windows,
+si no hay destino, parece que no pasó nada. Corrección propuesta: en Windows ofrecer
+"Guardar como" y en Android mantener compartir.
+
+**O-1 — Ticket en espera retomado sigue en la lista** con la nota "Retomado por ti (sin
+cobrar)" hasta que se cobra. Es correcto, pero debe explicarse en el manual del cajero.
+
+### Pendiente de una pasada manual (no se puede automatizar bien)
+
+- Cierre de corte con conteo por denominaciones (la UI tiene dos campos de efectivo:
+  fondo y contado; la automatización los confundió). La lógica está cubierta por pruebas
+  y el corte #1 sembrado se ve correcto.
+- Permisos con encargada (5678) y empleado (4321): la automatización no logró cerrar
+  sesión desde Ajustes.
+- Restauración de un respaldo (reemplaza la base y cierra la app).
+- Impresión en térmica y exportación a PDF abierta en un lector.
