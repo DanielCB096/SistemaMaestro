@@ -258,10 +258,21 @@ cobrar)" hasta que se cobra. Es correcto, pero debe explicarse en el manual del 
 
 ### Pendiente de una pasada manual (no se puede automatizar bien)
 
-- Cierre de corte con conteo por denominaciones (la UI tiene dos campos de efectivo:
-  fondo y contado; la automatización los confundió). La lógica está cubierta por pruebas
-  y el corte #1 sembrado se ve correcto.
-- Permisos con encargada (5678) y empleado (4321): la automatización no logró cerrar
-  sesión desde Ajustes.
-- Restauración de un respaldo (reemplaza la base y cierra la app).
-- Impresión en térmica y exportación a PDF abierta en un lector.
+- Impresión de ticket: **la función no existe** (ver G-1 en `estado-2026-12-06.md`).
+
+## Resultados de la pasada manual del 2026-12-06
+
+| Punto | Resultado |
+|---|---|
+| I4 Cierre de corte con diferencia $0.00 | OK: Corte #2, esperado $905.50, contado $905.50, siguiente periodo con $905.50 |
+| I5-I7 Historial y nuevo periodo | OK: Corte #2 en historial con rango; periodo nuevo desde las 18:02 con 0 ventas |
+| L1 Encargada entra | OK: rol Encargado, sin pestaña Reportes |
+| L2-L3 Sin costos | **FALLABA**: mostraba valorizado y costo. Corregido (F-3) y verificado |
+| L5 Empleado no anula | OK: en el detalle solo "Ver ticket" y "Cerrar" |
+| L1 Empleado sin costos | OK tras F-3; además sin Caja, Reportes, Clientes, Proveedores ni Gastos |
+| K4 Restaurar respaldo | OK: revierte al estado del respaldo y guarda `antes-restaurar.db` |
+
+**F-3 (corregido en 1.0.1).** `InventarioPage` no consultaba `VerCostos`; ahora oculta
+valorizado, costo y valor en inventario sin el permiso. Nota de alcance: quien registra
+una entrada o una merma sigue viendo el costo de ese producto, porque la operación lo
+necesita; el catálogo y los reportes respetan el permiso.
