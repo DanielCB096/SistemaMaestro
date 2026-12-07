@@ -271,6 +271,14 @@ cobrar)" hasta que se cobra. Es correcto, pero debe explicarse en el manual del 
 | L5 Empleado no anula | OK: en el detalle solo "Ver ticket" y "Cerrar" |
 | L1 Empleado sin costos | OK tras F-3; además sin Caja, Reportes, Clientes, Proveedores ni Gastos |
 | K4 Restaurar respaldo | OK: revierte al estado del respaldo y guarda `antes-restaurar.db` |
+| E7 Importar CSV con filas buenas y malas | OK (tras F-5): vista previa con 1 válida y 2 omitidas por fila; lote #1 |
+| E8 Revertir lote | OK: "1 producto(s) desactivados y su stock devuelto"; valorizado vuelve a $22,442 |
+| E7b Importar XLSX | OK: 2 productos, lote #2, sin filas omitidas |
+
+**F-5 (corregido en 1.0.1).** Importar catálogo abortaba con `COMException`: el selector
+de WinRT no funciona en esta app sin empaquetar. Ahora usa el mismo explorador propio que
+ya se usaba para restaurar respaldos (`SelectorRespaldoPage`, generalizado por
+extensiones) y en Android sigue con el selector del sistema.
 
 **F-3 (corregido en 1.0.1).** `InventarioPage` no consultaba `VerCostos`; ahora oculta
 valorizado, costo y valor en inventario sin el permiso. Nota de alcance: quien registra
