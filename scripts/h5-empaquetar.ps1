@@ -52,7 +52,12 @@ if (!(Test-Path (Join-Path $app "coreclr.dll"))) {
 }
 
 # El manifiesto toma la version de esquema de la propia app para no duplicarla.
-$json = & $dotnet run --project $proyectoSemilla -c Release -- --manifiesto
+# Se compila primero: si `dotnet run` recompila, imprime rutas y rompe el JSON.
+& $dotnet build $proyectoSemilla -c Release --no-restore | Out-Null
+if ($LASTEXITCODE -ne 0) {
+    throw "No se pudo compilar la herramienta de semilla."
+}
+$json = & $dotnet run --project $proyectoSemilla -c Release --no-build -- --manifiesto
 if ($LASTEXITCODE -ne 0) {
     throw "No se pudo leer el manifiesto de la app"
 }
